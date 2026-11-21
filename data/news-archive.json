@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-20T15:30:48.805053Z",
+  "updated_at": "2026-11-21T14:43:13.459084Z",
   "items": [
+    {
+      "title": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
+      "topic": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlhWdHBVZmpJb2tVT2NkNzBsSlE3V190NnozVjVsdTc3NGJhYlY1ZE4weXplUmVXYjF5c2VZeWFLTmtSa05TRlRwUTFXVDZrYmFOcHh2a1psQ19XeVlFeFZMR0ltdHNGS3dWcE5hR1otUmZGakdRblpwRENQdnB5MGllYmhFZElhYkU0YUxQYy1kemVxSDhJa2ZwNWs2NjlHRXVNTElhQnJYeEpoeGltZ2dhckZfLXBkNkUwMkc0ZWlla3QxWXRKQUN2SWlQZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-20T20:04:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Italy gives green light to Tesla self-driving system ahead of EU approval",
       "topic": "Italy gives green light to Tesla self-driving system ahead of EU approval",
