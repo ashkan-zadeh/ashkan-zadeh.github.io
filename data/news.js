@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-11-22T14:38:53.451594Z",
+  "generated_at": "2026-11-23T18:16:23.034044Z",
   "items": [
     {
       "title": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
@@ -24,17 +24,6 @@ window.NEWS_FEED = {
       "score": 49
     },
     {
-      "title": "Waymo pauses robotaxi rides on US freeways after California ban",
-      "topic": "Waymo pauses robotaxi rides on US freeways after California ban",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkw0bE5kQUlYTVp4amxvbkwtbnc3ZmZTc0FUaWtiUmtmbkF6SldmOXpGOUt0T3BHRk0zOVN3QXpLQ0d3UDRwakVSblEwT3h1NHV5ekdyVHhCMDJBOGtsZEdaZDJzUGlYTlMxRGxXWjZmRDU5dnh1Y1NyY0duUlFmNEF5YjVxQV85aVBhTUw3UGptQ1hBSFJQSXpVRkg4VXd4VEdlak9MTDdjM1FOTVdzaHB4djl1Y21VSGtLU1hLcS1OTTdl?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-18T00:18:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
-      "abstract": "Waymo has temporarily suspended or paused robotaxi operations in response to an incident or adverse conditions, illustrating that commercial AV services remain sensitive to edge-case failures. Such pauses are part of standard safety protocols in which operators pull vehicles until the cause is diagnosed and the system is updated or validated. The episode underscores the challenge of maintaining continuous commercial operations while meeting rigorous safety standards. It also provides real-world data that feeds back into improved fault-detection and operational-design-domain policies.",
-      "score": 43
-    },
-    {
       "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
       "topic": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVhqV2gyYlFPU1FIZlNHRkp4SGJHQVJmMzB3cHE0a29DRHpzS09Obzh5NmlQRFFQd25aaE90ZlVxMXJCaUI0Y1FsOEltc09rX0VRTlJZZ01oUlZXN05KV3NxRXpYclhwb0g1VFE4WFEwZ2tZNllMTkpjdFQ3RVBLeWZMTWVJN3B1OVQtWVM1NkNYbER5a2NwNm1HVmI3R1pjOHFoSzJOdzBucW8tZU53?oc=5",
@@ -57,15 +46,15 @@ window.NEWS_FEED = {
       "score": 27
     },
     {
-      "title": "Trump says he opposes 'globalist' AI regulation during APEC Summit",
-      "topic": "Trump says he opposes 'globalist' AI regulation during APEC Summit",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOY25IempOQ0pvNGMyRy02YlZwTDI5cFItajhaU202RHJWUW9LWGRpWGZZaVBLTkdaRkVMM0F4eXRMSW13bmthcGkwNW5uYUZUYkhFTzZJTTY2Tm1qZ0c1TjhsUTlrUTQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-19T05:15:46Z",
+      "title": "Detecting sleeper agents hiding in AI model neurons",
+      "topic": "Detecting sleeper agents hiding in AI model neurons",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHZpdjIteTl2WXJDSmFxeWE3cFZUS0N1Tlh3UXZQaU9DVnpLT2JrTGthcVR6UkItYmdYUExoSTByY1hJMTBDb0lBMlM2Tkp5Vms1bmxhVEJwZHQ0SUg3akFnRHlEcU5ESy1qdnpmalJCWGtPU19fa1A3TExiRE9rNXNiMlY0blJxdWhXaHdXZWZXZURuZ3RfdHZTRDFvV2ZwYmpvNG9ZVnE1SWxaUFE?oc=5",
+      "source": "Microsoft",
+      "published": "2026-11-10T08:00:00Z",
       "category": "ai",
-      "summary": "Headline tracked from Reuters as a recent AI signal.",
-      "abstract": "Governments or regulatory bodies have published new proposals or rulings on the governance of artificial intelligence systems. The policy addresses issues such as liability, transparency requirements, prohibited use cases, or mandatory safety evaluations for high-risk AI. For AV researchers, the regulatory trajectory shapes which AI architectures and validation approaches will be permissible in production systems. Industry groups and academic researchers are actively engaging with the policy process to ensure technically sound requirements.",
-      "score": 25
+      "summary": "Headline tracked from Microsoft as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
