@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T18:16:23.034044Z",
+  "generated_at": "2026-11-24T17:51:04.829786Z",
   "items": [
     {
       "title": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
@@ -24,37 +24,26 @@
       "score": 49
     },
     {
-      "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-      "topic": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVhqV2gyYlFPU1FIZlNHRkp4SGJHQVJmMzB3cHE0a29DRHpzS09Obzh5NmlQRFFQd25aaE90ZlVxMXJCaUI0Y1FsOEltc09rX0VRTlJZZ01oUlZXN05KV3NxRXpYclhwb0g1VFE4WFEwZ2tZNllMTkpjdFQ3RVBLeWZMTWVJN3B1OVQtWVM1NkNYbER5a2NwNm1HVmI3R1pjOHFoSzJOdzBucW8tZU53?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-11-10T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
-      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
-      "score": 27
+      "title": "California bans Waymo self-driving cars from freeways",
+      "topic": "California bans Waymo self-driving cars from freeways",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmR5UUhZeVFoVUFwOGVkZDBwTEREd1V6dVhWTEhoTWdaQWhFbHhmbWNaWlByRFR5bzUxTzVxNTN5WXl4MUhYQXgyMlFpNDg3dWpxNE9hdjZvV2dzVVpSM2RHcHdjTUQ1aVZxUER1UzFmanVqZTVKbnhfVHV2ZmRGQXlUYzlTeGhVS2JB?oc=5",
+      "source": "The Guardian",
+      "published": "2026-11-17T23:14:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from The Guardian as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
     },
     {
-      "title": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
-      "topic": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaElINHVRSDR6TTZ1WWVhODA4UmM1Y3pUd191NWptTkROaTJ2MWU0OXNsNEMtdUFzSjNrbll3MXFwU0laTWVONWdxalI3a3J3dGE0UXp6VEZnSGZndGkxQUpoNk1lZzhBZWxrRE8zMXlYdDBuZDdfenZvbUY0S255MjJLQnNXNXVkMWladWxLZ3M5Q1ZKMW15bi1Pd2tDazB1Vmp2NlhyaERNb0ZWMk5uUUpKUmpzSDg?oc=5",
-      "source": "WIRED",
-      "published": "2026-11-10T08:00:00Z",
+      "title": "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety",
+      "topic": "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1h2Mk12TldYZnlQcHE2RU5JcnBHYWExZUx1dFdXMFRfQS15Sk1aOGpUS3k1Y0JTOWNrdWxWTWE2QnU5TU15MGJyakZYQXFJTkNIdVcxbC14aHktNlNsWFA3aW9EVEE3TGFzUTJFZlExTHVmbTBYQnlKLVdLTlNieG41Unc0OEo4UDY4dFVWMERCZVVNLW9aOFk0bG9yZU9IdFZaanZDZ0JwX2I5SEtETDJ5YnltM2podWFHeEZn?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-23T17:03:44Z",
       "category": "ai",
-      "summary": "Headline tracked from WIRED as a recent AI signal.",
+      "summary": "Headline tracked from Reuters as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
-    },
-    {
-      "title": "Detecting sleeper agents hiding in AI model neurons",
-      "topic": "Detecting sleeper agents hiding in AI model neurons",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHZpdjIteTl2WXJDSmFxeWE3cFZUS0N1Tlh3UXZQaU9DVnpLT2JrTGthcVR6UkItYmdYUExoSTByY1hJMTBDb0lBMlM2Tkp5Vms1bmxhVEJwZHQ0SUg3akFnRHlEcU5ESy1qdnpmalJCWGtPU19fa1A3TExiRE9rNXNiMlY0blJxdWhXaHdXZWZXZURuZ3RfdHZTRDFvV2ZwYmpvNG9ZVnE1SWxaUFE?oc=5",
-      "source": "Microsoft",
-      "published": "2026-11-10T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from Microsoft as a recent AI signal.",
-      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
-      "score": 20
     },
     {
       "title": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
@@ -68,17 +57,6 @@
       "score": 69
     },
     {
-      "title": "FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving",
-      "topic": "FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving",
-      "url": "https://arxiv.org/abs/2611.26242v1",
-      "source": "arXiv",
-      "published": "2026-11-19T15:23:14Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "Off-road vision-language-action (VLA) models generate scene-conditioned plans, but frequent trajectory updates can repeatedly invoke expensive multimodal inference. Reusing a prediction reduces this demand while leaving its commands exposed to changes in vehicle motion. FastRoverVLA addresses this mismatch by decoupling visual plan generation from motion-conditioned execution.",
-      "abstract": "Off-road vision-language-action (VLA) models generate scene-conditioned plans, but frequent trajectory updates can repeatedly invoke expensive multimodal inference. Reusing a prediction reduces this demand while leaving its commands exposed to changes in vehicle motion. FastRoverVLA addresses this mismatch by decoupling visual plan generation from motion-conditioned execution.",
-      "score": 68
-    },
-    {
       "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
       "topic": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
       "url": "https://arxiv.org/abs/2611.16767v1",
@@ -88,6 +66,17 @@
       "summary": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully...",
       "abstract": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully curated driving videos spanning not only collision-related corner cases but also rare non-collision...",
       "score": 67
+    },
+    {
+      "title": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
+      "topic": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
+      "url": "https://arxiv.org/abs/2611.29800v1",
+      "source": "arXiv",
+      "published": "2026-11-22T22:04:15Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself.",
+      "abstract": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself.",
+      "score": 66
     }
   ]
 }
