@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-11-24T17:51:04.829786Z",
+  "generated_at": "2026-11-25T17:17:33.108033Z",
   "items": [
+    {
+      "title": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
+      "topic": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PaFNVb01SV1gzVUprd3JTMWZlSVVIRXQtVk1ROURnaU1ubTVhWVdMMU5TcUlhQjc3WnNINGhQTUtyTWF0aUw2aFpQdHJPaUVwTWVpWjF5aXR5WlFNbjRFdlQtU2UyUDRneTBZTU1lb3M5ZTVLdmViZFgzXy1PQQ?oc=5",
+      "source": "Electrek",
+      "published": "2026-11-25T15:45:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
       "topic": "Waymo recalls self-driving cars over closed freeway lanes, manual traffic control",
@@ -24,15 +35,15 @@
       "score": 49
     },
     {
-      "title": "California bans Waymo self-driving cars from freeways",
-      "topic": "California bans Waymo self-driving cars from freeways",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmR5UUhZeVFoVUFwOGVkZDBwTEREd1V6dVhWTEhoTWdaQWhFbHhmbWNaWlByRFR5bzUxTzVxNTN5WXl4MUhYQXgyMlFpNDg3dWpxNE9hdjZvV2dzVVpSM2RHcHdjTUQ1aVZxUER1UzFmanVqZTVKbnhfVHV2ZmRGQXlUYzlTeGhVS2JB?oc=5",
-      "source": "The Guardian",
-      "published": "2026-11-17T23:14:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from The Guardian as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
+      "title": "OpenAI and Anthropic Employees Are Reportedly Clashing With Company Leaders Over AI Safety",
+      "topic": "OpenAI and Anthropic Employees Are Reportedly Clashing With Company Leaders Over AI Safety",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2d6Tkh0dTFIMEJ0QW80OHlCZWRoWGtBN3Z1cUdTQV9rM3ZTU0JWdVBhM3NYcnJJaFlkcjYwaG5nczA2RHczQ2FpcXNMWDRyTFRYMFZ4dkZCaXdmaEdvU3dQb1B1d1N3RjZyX3ZRQS1rX3dDdzd4THlpYWJkeXh5dlB3ZXBqT01PeU0ycUdHUUpJaW9meThYTEY3NHRhUVdUYU55b2lpZGtiVFVpeFNPcVdCVXdwSVJaakRBcmx3?oc=5",
+      "source": "Gizmodo",
+      "published": "2026-11-24T22:15:30Z",
+      "category": "ai",
+      "summary": "Headline tracked from Gizmodo as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
     },
     {
       "title": "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety",
@@ -68,15 +79,15 @@
       "score": 67
     },
     {
-      "title": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
-      "topic": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
-      "url": "https://arxiv.org/abs/2611.29800v1",
+      "title": "Measuring the Reasoning-Action Coupling in Driving Vision-Language-Action Models through Counterfactuals",
+      "topic": "Measuring the Reasoning-Action Coupling in Driving Vision-Language-Action Models through Counterfactuals",
+      "url": "https://arxiv.org/abs/2610.30953v1",
       "source": "arXiv",
-      "published": "2026-11-22T22:04:15Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself.",
-      "abstract": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself.",
-      "score": 66
+      "published": "2026-10-22T09:04:06Z",
+      "category": "arxiv-explainability-av",
+      "summary": "Driving vision-language-action (VLA) models bring an appealing form of explainability to a safety-critical domain, since a system that can state the reasons for its maneuvers offers the transparency that deployment and public trust in autonomous driving demand. These models read the world into language before they act on it, describing the scene and reasoning over it in text that ranges from chain-of-thought to multi-stage question answering on the way to a trajectory. That framing quietly assumes two separable properties, namely that the trajectory follows the generated reasoning and that the generated reasoning tracks the causes that actually produce the trajectory.",
+      "abstract": "Driving vision-language-action (VLA) models bring an appealing form of explainability to a safety-critical domain, since a system that can state the reasons for its maneuvers offers the transparency that deployment and public trust in autonomous driving demand. These models read the world into language before they act on it, describing the scene and reasoning over it in text that ranges from chain-of-thought to multi-stage question answering on the way to a trajectory. That framing quietly assumes two separable properties, namely that the trajectory follows the generated reasoning and that the generated reasoning tracks the causes that actually produce the trajectory.",
+      "score": 64
     }
   ]
 }
