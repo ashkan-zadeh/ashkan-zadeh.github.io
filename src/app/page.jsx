@@ -1,8 +1,7 @@
 import { BookOpen, GraduationCap, MapPin } from 'lucide-react';
 import Image from 'next/image';
-import Link from 'next/link';
 import news from '../../data/news.json';
-import HeroNetwork from '../components/hero-network';
+import DrivingBackground from '../components/driving-background';
 import LegacyHomeLinks from '../components/legacy-home-links';
 import { Action, NewsList, ProjectCard, PublicationList, SectionHeading } from '../components/portfolio';
 import { awards, education, profile, projects, publications, timeline } from '../lib/portfolio';
@@ -20,29 +19,37 @@ export default function Home() {
     <>
       <LegacyHomeLinks />
       <section className="home-hero" id="about">
-        <HeroNetwork />
+        <DrivingBackground />
         <div className="shell hero-inner">
-          <Link className="now-pill" href="/about/">
-            <span className="hero-avatar">
-              <Image src={profile.image} alt="" width={40} height={30} />
-            </span>
-            <span className="status-dot" aria-hidden="true" />
-            <span>PhD candidate at <strong>QUT</strong></span>
-          </Link>
-          <h1 className="hero-title">Explainable AI for <em>autonomous driving.</em></h1>
-          <p className="hero-lede">
-            I’m <strong>{profile.name}</strong>. I combine multimodal driving data, vision-language models, and human factors to help automated vehicles explain their decisions in natural language.
-          </p>
-          <div className="actions hero-actions">
-            <Action href="/projects/" variant="primary">View research</Action>
-            <Action href="/publications/" variant="secondary" icon={null}>Publications</Action>
-            <Action href="/cv/" icon={null}>CV</Action>
+          <div className="hero-portrait">
+            <Image
+              src={profile.portrait}
+              alt={`Portrait of ${profile.name}`}
+              width={460}
+              height={460}
+              preload
+            />
           </div>
-          <ul className="hero-meta">
-            <li><MapPin size={15} aria-hidden="true" /> {profile.location}</li>
-            <li><GraduationCap size={16} aria-hidden="true" /> Computer Science PhD</li>
-            <li><BookOpen size={15} aria-hidden="true" /> <a href={profile.centreUrl}>ARC Training Centre for Automated Vehicles (AVR3)</a></li>
-          </ul>
+          <div className="hero-copy">
+            <p className="now-pill">
+              <span className="status-dot" aria-hidden="true" />
+              <span>PhD candidate at <strong>QUT</strong></span>
+            </p>
+            <h1 className="hero-title">Explainable AI for <em>autonomous driving.</em></h1>
+            <p className="hero-lede">
+              I’m <strong>{profile.name}</strong>. I combine multimodal driving data, vision-language models, and human factors to help automated vehicles explain their decisions in natural language.
+            </p>
+            <div className="actions hero-actions">
+              <Action href="/projects/" variant="primary">View research</Action>
+              <Action href="/publications/" variant="secondary" icon={null}>Publications</Action>
+              <Action href="/cv/" icon={null}>CV</Action>
+            </div>
+            <ul className="hero-meta">
+              <li><MapPin size={15} aria-hidden="true" /> {profile.location}</li>
+              <li><GraduationCap size={16} aria-hidden="true" /> Computer Science PhD</li>
+              <li><BookOpen size={15} aria-hidden="true" /> <a href={profile.centreUrl}>ARC Training Centre for Automated Vehicles (AVR3)</a></li>
+            </ul>
+          </div>
         </div>
       </section>
 

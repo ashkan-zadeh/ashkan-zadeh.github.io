@@ -19,7 +19,7 @@ export const metadata = {
     type: 'website',
     siteName: profile.name,
     description,
-    images: [{ url: profile.image, alt: 'Ashkan beside a sensor-equipped research vehicle' }],
+    images: [{ url: profile.portrait, alt: 'Portrait of Ashkan Yousefi Zadeh' }],
   },
 };
 
@@ -29,7 +29,7 @@ const person = {
   name: profile.name,
   alternateName: 'Ashkan Y. Zadeh',
   url: metadata.metadataBase.href,
-  image: new URL(profile.image, metadata.metadataBase).href,
+  image: new URL(profile.portrait, metadata.metadataBase).href,
   jobTitle: 'PhD Researcher in Applied AI',
   affiliation: { '@type': 'CollegeOrUniversity', name: profile.university, url: profile.universityUrl },
   sameAs: [profile.scholar, profile.github, profile.linkedin],

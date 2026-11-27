@@ -9,6 +9,7 @@ export const profile = {
   skills: ['Machine learning', 'Deep learning', 'Vision-language models', 'NLP', 'Human factors', 'Autonomous vehicles'],
   tools: ['Python', 'PyTorch', 'MongoDB', 'ROS 2', 'PostgreSQL', 'spaCy', 'Redis', 'Elasticsearch', 'Docker'],
   image: '/asset/img/ashkan-profile.jpg',
+  portrait: '/asset/img/ashkan-portrait.jpeg',
   cv: '/asset/img/Ashkan_CV_Sept_2026_Job.pdf',
   github: 'https://github.com/ashkan-zadeh',
   linkedin: 'https://linkedin.com/in/ashkan-ysf/',

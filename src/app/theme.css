@@ -24,7 +24,7 @@
   --accent-ink:  light-dark(#ffffff, #1b1407);
   --accent-soft: light-dark(rgba(143, 95, 0, 0.08), rgba(227, 181, 90, 0.11));
   --glow:        light-dark(rgba(214, 160, 40, 0.20), rgba(227, 181, 90, 0.14));
-  /* secondary signal color, used sparingly (connectome spikes, charts) */
+  /* secondary signal color, used sparingly (sensor returns and charts) */
   --signal:      light-dark(#1f7a72, #5fd3c6);
   --signal-soft: light-dark(rgba(31, 122, 114, 0.10), rgba(95, 211, 198, 0.12));
 

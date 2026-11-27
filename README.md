@@ -1,6 +1,6 @@
 # Ashkan Yousefi Zadeh
 
-Research portfolio for [ashk4n.me](https://ashk4n.me), built with Next.js. The design ports the [MIT-licensed theme from Quilee Simeon’s portfolio](https://github.com/qsimeon/qsimeon.github.io), including the design tokens, hero animation, and editorial layout. See [LICENSE-qsimeon](LICENSE-qsimeon) for its licence.
+Research portfolio for [ashk4n.me](https://ashk4n.me), built with Next.js. The design ports the [MIT-licensed theme from Quilee Simeon’s portfolio](https://github.com/qsimeon/qsimeon.github.io), including the design tokens and editorial layout. The homepage uses a custom animation of a vehicle with LiDAR and radar returns. See [LICENSE-qsimeon](LICENSE-qsimeon) for its licence.
 
 ## Local development
 

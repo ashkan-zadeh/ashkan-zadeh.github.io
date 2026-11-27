@@ -7,10 +7,12 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { profile } from '../lib/portfolio';
 
+const aboutHref = '/about/';
+
 const navItems = [
+  ['About me', aboutHref],
   ['Research', '/projects/'],
   ['Publications', '/publications/'],
-  ['About', '/about/'],
   ['CV', '/cv/'],
 ];
 
@@ -74,9 +76,17 @@ export default function Navigation() {
             <span className="monogram" aria-hidden="true">az</span>
             <span className="brand-name">{profile.name}</span>
           </Link>
-          <nav className="desktop-nav" aria-label="Main navigation">
+          <nav className="primary-nav" aria-label="Main navigation">
             {navItems.map(([label, href]) => (
-              <Link aria-current={matches(href) ? 'page' : undefined} href={href} key={href}>{label}</Link>
+              <Link
+                aria-current={matches(href) ? 'page' : undefined}
+                className={href === aboutHref ? 'nav-about' : undefined}
+                href={href}
+                key={href}
+                onClick={() => setMenuOpen(false)}
+              >
+                {label}
+              </Link>
             ))}
           </nav>
           <div className="header-actions">
@@ -105,7 +115,7 @@ export default function Navigation() {
           </div>
         </div>
         <nav className="mobile-nav" aria-label="Mobile navigation" hidden={!menuOpen} id="mobile-nav">
-          {[...navItems, ['Lectures', '/lectures/'], ['News Archive', '/news-archive/']].map(([label, href]) => (
+          {[...navItems.filter(([, href]) => href !== aboutHref), ['Lectures', '/lectures/'], ['News Archive', '/news-archive/']].map(([label, href]) => (
             <Link aria-current={matches(href) ? 'page' : undefined} href={href} key={href} onClick={() => setMenuOpen(false)}>
               {label}
             </Link>
