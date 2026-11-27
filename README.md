@@ -1,20 +1,23 @@
-# Ashkan Yousefi Zadeh Portfolio
+# Ashkan Yousefi Zadeh
 
-Personal website for GitHub Pages, rebuilt with `@wkocjan/gatsby-theme-intro`.
+Research portfolio for [ashk4n.me](https://ashk4n.me), built with Next.js, Tailwind CSS and Motion. The layout adapts the split hero, theme switcher and featured project cards from the [CodeBucks portfolio starter](https://github.com/codebucks27/Next.js-Developer-Portfolio-Starter-Code).
 
 ## Local development
 
+Requires Node.js 20.9 or later. The Pages workflow uses Node.js 22.
+
 ```bash
-npm install
-npm run develop
+npm ci
+npm run dev
 ```
 
-## Build
+## Static build
 
 ```bash
 npm run build
+npm run serve
 ```
 
-The GitHub Pages workflow builds Gatsby and deploys the generated `public/` folder.
+The build exports to `out/` for GitHub Pages. The preparation step copies existing public assets into `public/` so paper, CV, poster, video and feed URLs continue to resolve. The scheduled news workflow still updates the source files in `data/`, which the next build picks up.
 
-Note: Gatsby 3 can fail when this repository is built from a path containing an apostrophe, such as `Ashkan's-PhD`. GitHub Actions builds from a clean checkout path, and local verification was completed from `/private/tmp/ashkan-website-build`.
+Update research, publications and profile links in `src/lib/portfolio.js`. The primary pages live in `src/app/`.
