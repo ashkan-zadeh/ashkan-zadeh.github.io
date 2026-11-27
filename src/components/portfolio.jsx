@@ -2,6 +2,7 @@ import { ArrowDownToLine, ArrowRight, ArrowUpRight, Mail } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { asset, profile } from '../lib/portfolio';
+import PerceptionBackdrop from './perception-backdrop';
 
 const icons = {
   download: ArrowDownToLine,
@@ -30,9 +31,10 @@ export function PageHeading({ eyebrow, title, children }) {
   );
 }
 
-export function SectionHeading({ eyebrow, title, children }) {
+export function SectionHeading({ eyebrow, title, backdrop, children }) {
   return (
-    <div className="section-heading">
+    <div className={`section-heading${backdrop ? ' section-heading-with-backdrop' : ''}`}>
+      {backdrop && <PerceptionBackdrop view={backdrop} />}
       <div>
         {eyebrow && <p className="eyebrow">{eyebrow}</p>}
         <h2>{title}</h2>

@@ -55,7 +55,7 @@ export default function Home() {
 
       <div className="shell">
         <section className="home-section" id="research">
-          <SectionHeading eyebrow="Research projects" title={<>Selected <em>work.</em></>}>
+          <SectionHeading backdrop="detection" eyebrow="Research projects" title={<>Selected <em>work.</em></>}>
             <Action href="/projects/">All projects</Action>
           </SectionHeading>
           <div className="project-grid home-projects">
@@ -69,7 +69,7 @@ export default function Home() {
         </ul>
 
         <section className="home-section" id="path">
-          <SectionHeading eyebrow="Academic background" title={<>Experience and <em>education.</em></>}>
+          <SectionHeading backdrop="features" eyebrow="Academic background" title={<>Experience and <em>education.</em></>}>
             <Action href="/cv/">Full CV</Action>
           </SectionHeading>
           <ol className="career-list">
@@ -98,14 +98,14 @@ export default function Home() {
         </section>
 
         <section className="home-section" id="publications">
-          <SectionHeading eyebrow="Papers" title={<>Recent <em>publications.</em></>}>
+          <SectionHeading backdrop="segmentation" eyebrow="Papers" title={<>Recent <em>publications.</em></>}>
             <Action href="/publications/">All publications</Action>
           </SectionHeading>
           <PublicationList publications={publications.slice(0, 3)} compact />
         </section>
 
         <section className="home-section" id="news">
-          <SectionHeading eyebrow="News feed" title={<>AI and <em>mobility news.</em></>}>
+          <SectionHeading backdrop="tracking" eyebrow="News feed" title={<>AI and <em>mobility news.</em></>}>
             <Action href="/news-archive/">News archive</Action>
           </SectionHeading>
           <NewsList items={news.items.slice(0, 10)} />
