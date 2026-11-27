@@ -1,3 +1,5 @@
+import { mountCanvasAnimation } from './canvas-animation';
+
 // Decorative top-down driving scene. Coordinates and returns are illustrative.
 const palette = {
   light: {
@@ -147,24 +149,14 @@ export function mountDrivingScene(canvas) {
   const context = canvas.getContext('2d');
   if (!context) return;
 
-  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const listeners = new AbortController();
-  const options = { signal: listeners.signal };
-
   let width = 0;
   let height = 0;
   let halfRoad = 0;
   let extent = 0;
   let returns = [];
-  let colours = palette.light;
-  let previous = 0;
-  let elapsed = 0;
-  let frame = null;
-  let visible = false;
-  let paused = false;
 
-  function paint() {
-    const seconds = reduceMotion.matches ? 0 : elapsed;
+  function paint(seconds, theme) {
+    const colours = palette[theme] ?? palette.light;
     const narrow = width <= 760;
     const progress = (seconds / 13 + .36) % 1;
     const x = halfRoad * .47;
@@ -203,62 +195,21 @@ export function mountDrivingScene(canvas) {
     canvas.width = Math.round(width * scale);
     canvas.height = Math.round(height * scale);
     context.setTransform(scale, 0, 0, scale, 0, 0);
-    paint();
   }
-
-  function animate(now) {
-    elapsed += Math.min((now - previous) / 1000, .05);
-    previous = now;
-    paint();
-    frame = requestAnimationFrame(animate);
-  }
-
-  function updatePlayback() {
-    const shouldPlay = visible && !paused && !reduceMotion.matches && !document.hidden;
-    if (shouldPlay && frame === null) {
-      previous = performance.now();
-      frame = requestAnimationFrame(animate);
-    } else if (!shouldPlay && frame !== null) {
-      cancelAnimationFrame(frame);
-      frame = null;
-    }
-  }
-
-  function applyTheme() {
-    colours = palette[document.documentElement.dataset.theme] ?? palette.light;
-    paint();
-  }
-
-  const dimensions = new ResizeObserver(resize);
-  const intersection = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
-    updatePlayback();
-  });
-  const theme = new MutationObserver(applyTheme);
 
   resize();
-  applyTheme();
+  const animation = mountCanvasAnimation(canvas, paint);
+  const dimensions = new ResizeObserver(() => {
+    resize();
+    animation.paint();
+  });
   dimensions.observe(canvas);
-  intersection.observe(canvas);
-  theme.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-  document.addEventListener('visibilitychange', updatePlayback, options);
-  reduceMotion.addEventListener('change', () => {
-    updatePlayback();
-    paint();
-  }, options);
 
   return {
-    setPaused(value) {
-      paused = value;
-      updatePlayback();
-    },
+    setPaused: animation.setPaused,
     dispose() {
-      paused = true;
-      updatePlayback();
+      animation.dispose();
       dimensions.disconnect();
-      intersection.disconnect();
-      theme.disconnect();
-      listeners.abort();
     },
   };
 }

@@ -2,6 +2,7 @@ import { ArrowDownToLine, ArrowRight, ArrowUpRight, Mail } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { asset, profile } from '../lib/portfolio';
+import { BackgroundToggle } from './background-playback';
 import PerceptionBackdrop from './perception-backdrop';
 
 const icons = {
@@ -39,7 +40,10 @@ export function SectionHeading({ eyebrow, title, backdrop, children }) {
         {eyebrow && <p className="eyebrow">{eyebrow}</p>}
         <h2>{title}</h2>
       </div>
-      {children}
+      <div className="section-heading-actions">
+        {children}
+        {backdrop && <BackgroundToggle className="section-playback" />}
+      </div>
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import { BookOpen, GraduationCap, MapPin } from 'lucide-react';
 import Image from 'next/image';
 import news from '../../data/news.json';
+import { BackgroundPlayback } from '../components/background-playback';
 import DrivingBackground from '../components/driving-background';
 import LegacyHomeLinks from '../components/legacy-home-links';
 import { Action, NewsList, ProjectCard, PublicationList, SectionHeading } from '../components/portfolio';
@@ -16,7 +17,7 @@ const careerHighlights = [doctoral, teaching, automotive, vehicleSociety];
 export default function Home() {
   const [narrate, ...otherProjects] = projects;
   return (
-    <>
+    <BackgroundPlayback>
       <LegacyHomeLinks />
       <section className="home-hero" id="about">
         <DrivingBackground />
@@ -111,6 +112,6 @@ export default function Home() {
           <NewsList items={news.items.slice(0, 10)} />
         </section>
       </div>
-    </>
+    </BackgroundPlayback>
   );
 }

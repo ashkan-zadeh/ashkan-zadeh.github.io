@@ -327,16 +327,27 @@ h1, h2, h3 { text-wrap: balance; }
   height: 100%;
   object-fit: contain;
   object-position: right center;
-  opacity: .74;
+  opacity: .84;
   pointer-events: none;
   mask-image: linear-gradient(90deg, transparent 2%, #000 40%),
     linear-gradient(180deg, #000 72%, transparent);
   mask-composite: intersect;
 }
 
-.section-heading-with-backdrop > .action {
+.section-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.section-heading-with-backdrop .section-heading-actions {
   background: var(--paper);
   box-shadow: 0 0 12px 6px var(--paper);
+}
+
+.section-playback {
+  border: 1px solid var(--line);
+  background: var(--surface);
 }
 
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
@@ -756,8 +767,8 @@ h1, h2, h3 { text-wrap: balance; }
   .hero-meta { display: grid; gap: .55rem; }
   .hero-lede { font-size: 1.05rem; }
   .section-heading { align-items: flex-start; }
-  .section-backdrop { width: 100%; opacity: .42; object-position: right bottom; }
-  .section-heading-with-backdrop > .action { margin-left: auto; }
+  .section-backdrop { width: 100%; opacity: .56; object-position: right bottom; }
+  .section-heading-with-backdrop .section-heading-actions { margin-left: auto; }
   .project-grid, .home-projects, .about-two-column, .research-interests, .activity-gallery { grid-template-columns: 1fr; }
   .home-projects > .project-card { grid-column: auto; }
   .project-image { aspect-ratio: 2.25; }
@@ -781,7 +792,7 @@ h1, h2, h3 { text-wrap: balance; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-playback { display: none; }
+  .background-playback { display: none; }
   .monogram, .action, .project-card, .project-image img { transition: none; }
   .brand:hover .monogram, .project-card:hover, .project-card:hover .project-image img { transform: none; }
 }

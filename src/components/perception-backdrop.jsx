@@ -1,20 +1,32 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { mountCanvasAnimation } from '../lib/canvas-animation';
 import { drawPerceptionScene, sceneHeight, sceneWidth } from '../lib/perception-scenes';
+import { useBackgroundPlayback } from './background-playback';
 
 export default function PerceptionBackdrop({ view }) {
   const canvas = useRef(null);
+  const animation = useRef(null);
+  const { paused } = useBackgroundPlayback();
 
   useEffect(() => {
-    const root = document.documentElement;
-    const repaint = () => drawPerceptionScene(canvas.current, view, root.dataset.theme);
-    repaint();
+    const element = canvas.current;
+    animation.current = mountCanvasAnimation(
+      element,
+      (seconds, theme) => drawPerceptionScene(element, view, theme, seconds),
+      32,
+    );
 
-    const observer = new MutationObserver(repaint);
-    observer.observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-    return () => observer.disconnect();
+    return () => {
+      animation.current.dispose();
+      animation.current = null;
+    };
   }, [view]);
+
+  useEffect(() => {
+    animation.current.setPaused(paused);
+  }, [paused, view]);
 
   return (
     <canvas

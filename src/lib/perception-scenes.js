@@ -15,11 +15,45 @@ const buildings = [
 const trees = [[72, 74, 15], [255, 67, 11], [470, 82, 11], [586, 91, 17]];
 
 const objects = [
-  { name: 'VAN', kind: 'vehicle', box: [373, 69, 34, 29], accent: 'blue' },
-  { name: 'CAR', kind: 'vehicle', box: [412, 108, 65, 39], accent: 'teal' },
-  { name: 'CYCLIST', kind: 'cyclist', box: [290, 105, 41, 43], accent: 'gold' },
-  { name: 'PERSON', kind: 'pedestrian', box: [519, 94, 24, 47], accent: 'rose' },
+  {
+    name: 'VAN', kind: 'vehicle', accent: 'blue', size: [34, 29],
+    from: [367, 66], to: [383, 123], duration: 8.4, offset: .28,
+  },
+  {
+    name: 'CAR', kind: 'vehicle', accent: 'teal', size: [65, 39],
+    from: [393, 83], to: [469, 131], duration: 6.8, offset: .55,
+  },
+  {
+    name: 'CYCLIST', kind: 'cyclist', accent: 'gold', size: [41, 43],
+    from: [335, 83], to: [258, 129], duration: 7.2, offset: .61,
+  },
+  {
+    name: 'PERSON', kind: 'pedestrian', accent: 'rose', size: [24, 47],
+    from: [477, 78], to: [560, 111], duration: 8.8, offset: .50,
+  },
 ];
+
+function boundsAt(object, progress) {
+  const scale = .62 + progress * .44;
+  return [
+    object.from[0] + (object.to[0] - object.from[0]) * progress,
+    object.from[1] + (object.to[1] - object.from[1]) * progress,
+    object.size[0] * scale,
+    object.size[1] * scale,
+  ];
+}
+
+function movingObjects(seconds) {
+  return objects.map((object) => {
+    const progress = (seconds / object.duration + object.offset) % 1;
+    return {
+      ...object,
+      progress,
+      box: boundsAt(object, progress),
+      visibility: Math.min(1, progress * 9, (1 - progress) * 9),
+    };
+  });
+}
 
 const palettes = {
   light: {
@@ -103,13 +137,13 @@ function drawStreet(context, colours, segmented) {
   context.globalAlpha = 1;
 }
 
-function drawObject(context, object, colours, segmented) {
+function drawObject(context, object, colours, segmented, seconds) {
   const [x, y, w, h] = object.box;
   const colour = segmented ? semantic[object.kind] : colours.ink;
   context.save();
   context.translate(x, y);
   context.scale(w / 100, h / 100);
-  context.globalAlpha = segmented ? .82 : .43;
+  context.globalAlpha = (segmented ? .82 : .48) * object.visibility;
 
   if (object.kind === 'vehicle') {
     shape(context, [[7, 43], [20, 29], [31, 9], [71, 9], [82, 29], [94, 45], [94, 87], [7, 87]], colour);
@@ -131,9 +165,10 @@ function drawObject(context, object, colours, segmented) {
     dot(context, 59, 13, 9, colour);
     line(context, [[59, 25], [43, 43], [65, 50]], colour, 8);
   } else {
+    const stride = 8 * Math.sin(seconds * 8);
     dot(context, 51, 14, 11, colour);
-    line(context, [[50, 28], [50, 60], [32, 92]], colour, 13);
-    line(context, [[50, 60], [69, 91]], colour, 13);
+    line(context, [[50, 28], [50, 60], [32 + stride, 92]], colour, 13);
+    line(context, [[50, 60], [69 - stride, 91]], colour, 13);
     line(context, [[51, 35], [25, 59]], colour, 8);
     line(context, [[52, 35], [74, 52]], colour, 8);
   }
@@ -144,7 +179,7 @@ function drawObject(context, object, colours, segmented) {
 function detectionBox(context, object, colours) {
   const [x, y, w, h] = object.box;
   const accent = colours[object.accent];
-  context.globalAlpha = .85;
+  context.globalAlpha = .91 * object.visibility;
   context.strokeStyle = accent;
   context.lineWidth = 1;
   context.strokeRect(x, y, w, h);
@@ -161,39 +196,56 @@ function detectionBox(context, object, colours) {
   context.globalAlpha = 1;
 }
 
-function drawFeatures(context, colours) {
-  const points = [
-    [147, 51], [198, 59], [259, 78], [289, 107], [321, 143], [381, 74],
-    [403, 89], [446, 126], [480, 101], [492, 58], [533, 102], [559, 143],
-  ];
-  context.globalAlpha = .81;
-  for (const [x, y] of points) {
+function arrow(context, [x, y], [dx, dy], colour) {
+  const end = [x + dx, y + dy];
+  const angle = Math.atan2(dy, dx);
+  line(context, [[x, y], end], colour, 1.2);
+  line(context, [
+    [end[0] - 5 * Math.cos(angle - .55), end[1] - 5 * Math.sin(angle - .55)],
+    end,
+    [end[0] - 5 * Math.cos(angle + .55), end[1] - 5 * Math.sin(angle + .55)],
+  ], colour);
+}
+
+const features = [[147, 51], [198, 59], [259, 78], [321, 143], [480, 101], [492, 58], [533, 102], [559, 143]];
+
+function drawFeatures(context, colours, detections, seconds) {
+  context.globalAlpha = .77;
+  for (const [x, y] of features) {
     const dx = (x - horizon[0]) * .14;
     const dy = Math.max(6, (y - horizon[1]) * .26);
-    const end = [x + dx, y + dy];
-    const angle = Math.atan2(dy, dx);
-    dot(context, x, y, 3.1, colours.teal);
-    line(context, [[x, y], end], colours.gold, 1.2);
-    line(context, [
-      [end[0] - 5 * Math.cos(angle - .55), end[1] - 5 * Math.sin(angle - .55)],
-      end,
-      [end[0] - 5 * Math.cos(angle + .55), end[1] - 5 * Math.sin(angle + .55)],
-    ], colours.gold);
+    const travel = (seconds * .82 + x / 1200) % 1;
+    arrow(context, [x, y], [dx, dy], colours.gold);
+    dot(context, x + dx * travel, y + dy * travel, 2.65, colours.teal);
+  }
+
+  for (const object of detections) {
+    const [x, y, w, h] = object.box;
+    const [nextX, nextY] = boundsAt(object, Math.min(1, object.progress + .24));
+    context.globalAlpha = .9 * object.visibility;
+    const point = [x + w * .55, y + h * .31];
+    dot(context, ...point, 3.3, colours.teal);
+    arrow(context, point, [nextX - x, nextY - y], colours.gold);
   }
   context.globalAlpha = 1;
 }
 
-function drawTracks(context, colours) {
-  for (const object of objects) {
-    const [x, y, w, h] = object.box;
-    const bottom = [x + w / 2, y + h + 3];
-    const direction = (bottom[0] - horizon[0]) * .32;
-    const trail = [bottom, [bottom[0] + direction, bottom[1] + 16], [bottom[0] + direction * 2, bottom[1] + 31]];
-    context.globalAlpha = .64;
-    context.setLineDash([3, 5]);
-    line(context, trail, colours[object.accent], 1.4);
+function drawTracks(context, colours, detections) {
+  for (const object of detections) {
+    const trail = [];
+    for (const delay of [0, .65, 1.35, 2.1]) {
+      const phase = object.progress - delay / object.duration;
+      if (phase < 0) break;
+      const [x, y, w, h] = boundsAt(object, phase);
+      trail.push([x + w / 2, y + h + 3]);
+    }
+    if (trail.length < 2) continue;
+
+    context.globalAlpha = .77 * object.visibility;
+    context.setLineDash([3, 4]);
+    line(context, trail, colours[object.accent], 1.6);
     context.setLineDash([]);
-    for (const [px, py] of trail.slice(1)) dot(context, px, py, 2, colours[object.accent]);
+    for (const [x, y] of trail.slice(1)) dot(context, x, y, 2, colours[object.accent]);
   }
   context.globalAlpha = 1;
 }
@@ -211,7 +263,7 @@ function drawLegend(context, colours) {
   }
 }
 
-export function drawPerceptionScene(canvas, view, theme) {
+export function drawPerceptionScene(canvas, view, theme, seconds) {
   const context = canvas.getContext('2d');
   if (!context) return;
 
@@ -219,14 +271,15 @@ export function drawPerceptionScene(canvas, view, theme) {
   context.clearRect(0, 0, sceneWidth, sceneHeight);
   const colours = palettes[theme] ?? palettes.light;
   const segmented = view === 'segmentation';
+  const detections = movingObjects(seconds);
 
   drawStreet(context, colours, segmented);
-  for (const object of objects) drawObject(context, object, colours, segmented);
+  for (const object of detections) drawObject(context, object, colours, segmented, seconds);
 
-  if (view === 'features') drawFeatures(context, colours);
-  if (view === 'tracking') drawTracks(context, colours);
+  if (view === 'features') drawFeatures(context, colours, detections, seconds);
+  if (view === 'tracking') drawTracks(context, colours, detections);
   if (view === 'detection' || view === 'tracking') {
-    for (const object of objects) detectionBox(context, object, colours);
+    for (const object of detections) detectionBox(context, object, colours);
   }
   if (segmented) drawLegend(context, colours);
 }
