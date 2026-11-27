@@ -1,6 +1,9 @@
+import { drawNeuralNetwork } from './neural-network';
+
 // Illustrative camera views. The geometry and labels describe a synthetic scene.
-export const sceneWidth = 600;
-export const sceneHeight = 180;
+export const sceneWidth = 822;
+export const sceneHeight = 225;
+const cameraWidth = 600;
 
 const horizon = [382, 56];
 const road = [[316, 62], [424, 62], [597, 174], [37, 174]];
@@ -250,6 +253,47 @@ function drawTracks(context, colours, detections) {
   context.globalAlpha = 1;
 }
 
+function drawAttention(context, detections, colours, seconds) {
+  // Normalised illustrative weights highlight different objects over time.
+  const tokens = detections.map((object, i) => {
+    const [x, y, w, h] = object.box;
+    return {
+      x: x + w / 2,
+      y: y + h / 2,
+      weight: Math.exp(1.8 * Math.cos(seconds * 1.7 + i * 1.8)) * object.visibility,
+    };
+  });
+  const total = tokens.reduce((sum, token) => sum + token.weight, 0);
+  if (total === 0) return;
+
+  for (let y = 53; y < 173; y += 10) {
+    for (let x = 277; x < 596; x += 10) {
+      let weight = 0;
+      for (const token of tokens) {
+        const dx = x - token.x;
+        const dy = y - token.y;
+        weight += (token.weight / total) * Math.exp(-(dx * dx + dy * dy) / 1350);
+      }
+      if (weight < .04) continue;
+      context.globalAlpha = Math.min(.68, weight * 1.12);
+      context.fillStyle = weight > .36 ? colours.rose : colours.gold;
+      context.fillRect(x - 3.8, y - 3.8, 7.6, 7.6);
+    }
+  }
+
+  const strongest = tokens.reduce((best, token) => token.weight > best.weight ? token : best);
+  context.globalAlpha = .86;
+  context.strokeStyle = colours.rose;
+  context.lineWidth = 1.45;
+  context.beginPath();
+  context.arc(strongest.x, strongest.y, 15 + 4 * Math.sin(seconds * 3.5), 0, Math.PI * 2);
+  context.stroke();
+  context.font = 'bold 10px monospace';
+  context.fillStyle = colours.rose;
+  context.fillText('ATTENTION', 383, 42);
+  context.globalAlpha = 1;
+}
+
 function drawLegend(context, colours) {
   context.font = '10px monospace';
   let x = 246;
@@ -263,23 +307,38 @@ function drawLegend(context, colours) {
   }
 }
 
-export function drawPerceptionScene(canvas, view, theme, seconds) {
+export function drawPerceptionScene(canvas, view, theme, seconds, compact) {
+  const width = compact ? cameraWidth : sceneWidth;
+  if (canvas.width !== width * 2) canvas.width = width * 2;
   const context = canvas.getContext('2d');
   if (!context) return;
 
-  context.setTransform(canvas.width / sceneWidth, 0, 0, canvas.height / sceneHeight, 0, 0);
-  context.clearRect(0, 0, sceneWidth, sceneHeight);
+  context.setTransform(canvas.width / width, 0, 0, canvas.height / sceneHeight, 0, 0);
+  context.clearRect(0, 0, width, sceneHeight);
   const colours = palettes[theme] ?? palettes.light;
-  const segmented = view === 'segmentation';
+  const combined = view === 'combined';
+  const segmented = combined || view === 'segmentation';
+  const attention = combined || view === 'attention';
   const detections = movingObjects(seconds);
 
+  drawNeuralNetwork(context, {
+    x: compact ? 36 : 41,
+    y: compact ? 15 : 33,
+    width: 274,
+    height: compact ? 122 : 155,
+  }, seconds, theme);
+
+  context.save();
+  context.translate(compact ? 0 : 223, 22);
   drawStreet(context, colours, segmented);
+  if (attention) drawAttention(context, detections, colours, seconds);
   for (const object of detections) drawObject(context, object, colours, segmented, seconds);
 
-  if (view === 'features') drawFeatures(context, colours, detections, seconds);
-  if (view === 'tracking') drawTracks(context, colours, detections);
-  if (view === 'detection' || view === 'tracking') {
+  if (combined || view === 'features') drawFeatures(context, colours, detections, seconds);
+  if (view === 'attention') drawTracks(context, colours, detections);
+  if (attention || view === 'detection') {
     for (const object of detections) detectionBox(context, object, colours);
   }
   if (segmented) drawLegend(context, colours);
+  context.restore();
 }

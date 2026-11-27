@@ -2,6 +2,7 @@ import '@fontsource-variable/geist';
 import '@fontsource-variable/geist-mono';
 import '@fontsource/instrument-serif/latin-400-italic.css';
 import Link from 'next/link';
+import { BackgroundPlayback } from '../components/background-playback';
 import Navigation, { SocialLinks } from '../components/navigation';
 import { Action } from '../components/portfolio';
 import { profile } from '../lib/portfolio';
@@ -56,7 +57,9 @@ export default function RootLayout({ children }) {
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
         <Navigation />
-        <main id="main">{children}</main>
+        <BackgroundPlayback>
+          <main id="main">{children}</main>
+        </BackgroundPlayback>
         <footer className="site-footer" id="contact">
           <div className="shell">
             <div className="footer-contact">

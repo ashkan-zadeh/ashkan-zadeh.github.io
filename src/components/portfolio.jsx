@@ -25,9 +25,11 @@ export function Action({ children, href, icon = 'arrow', variant = 'text', downl
 export function PageHeading({ eyebrow, title, children }) {
   return (
     <header className="page-heading">
+      <PerceptionBackdrop className="page-backdrop" view="combined" />
       {eyebrow && <p className="eyebrow">{eyebrow}</p>}
       <h1>{title}</h1>
       {children && <div className="page-intro">{children}</div>}
+      <BackgroundToggle className="page-playback" />
     </header>
   );
 }
