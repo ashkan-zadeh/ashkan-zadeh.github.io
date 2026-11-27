@@ -30,8 +30,16 @@ export function PageHeading({ eyebrow, title, children }) {
   );
 }
 
-export function SectionHeading({ title, children }) {
-  return <div className="section-heading"><h2>{title}</h2>{children}</div>;
+export function SectionHeading({ eyebrow, title, children }) {
+  return (
+    <div className="section-heading">
+      <div>
+        {eyebrow && <p className="eyebrow">{eyebrow}</p>}
+        <h2>{title}</h2>
+      </div>
+      {children}
+    </div>
+  );
 }
 
 export function ResearchPhoto({ portrait = false }) {
@@ -131,9 +139,12 @@ export function NewsList({ items, heading: Heading = 'h3' }) {
         const date = formatDate(published);
         return (
           <li key={url}>
-            <p className="eyebrow">{source}{category && ` · ${category.replaceAll("-", " ")}`}{date && <> · <time dateTime={published}>{date}</time></>}</p>
-            <Heading><a href={url}>{title}<ArrowUpRight size={16} aria-hidden="true" /></a></Heading>
-            {summary && <p className="entry-detail">{summary}</p>}
+            {date && <time className="news-date" dateTime={published}>{date}</time>}
+            <div className="news-copy">
+              <p className="eyebrow">{source}{category && ` · ${category.replaceAll('-', ' ')}`}</p>
+              <Heading><a href={url}>{title}<ArrowUpRight size={16} aria-hidden="true" /></a></Heading>
+              {summary && <p className="entry-detail">{summary}</p>}
+            </div>
           </li>
         );
       })}

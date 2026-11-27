@@ -1,17 +1,17 @@
 'use client';
 
 import { GraduationCap, Github, Linkedin, Menu, Moon, Sun, X, Youtube } from 'lucide-react';
-import { LayoutGroup, MotionConfig, motion } from 'motion/react';
+import { MotionConfig, motion } from 'motion/react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { profile } from '../lib/portfolio';
 
 const navItems = [
-  ['Home', '/'],
-  ['About', '/about/'],
-  ['Projects', '/projects/'],
+  ['Research', '/projects/'],
   ['Publications', '/publications/'],
+  ['About', '/about/'],
+  ['CV', '/cv/'],
 ];
 
 const socials = [
@@ -71,24 +71,15 @@ export default function Navigation() {
       <header className="site-header">
         <div className="shell header-inner">
           <Link className="brand" href="/" aria-label={`${profile.name}, home`} onClick={() => setMenuOpen(false)}>
-            <span className="monogram" aria-hidden="true">AZ</span>
-            <span className="brand-name">Ashkan Y. Zadeh</span>
+            <span className="monogram" aria-hidden="true">az</span>
+            <span className="brand-name">{profile.name}</span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
-            <LayoutGroup id="desktop-nav">
-              {navItems.map(([label, href]) => {
-                const active = matches(href);
-                return (
-                  <Link aria-current={active ? 'page' : undefined} href={href} key={href}>
-                    {label}
-                    {active && <motion.span className="active-line" layoutId="active-line" />}
-                  </Link>
-                );
-              })}
-            </LayoutGroup>
+            {navItems.map(([label, href]) => (
+              <Link aria-current={matches(href) ? 'page' : undefined} href={href} key={href}>{label}</Link>
+            ))}
           </nav>
           <div className="header-actions">
-            <div className="desktop-socials"><SocialLinks /></div>
             <motion.button
               type="button"
               className="icon-button theme-toggle"

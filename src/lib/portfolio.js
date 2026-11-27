@@ -97,6 +97,18 @@ export const publications = [
   ],
 ];
 
+export const education = [
+  ['PhD in Computer Science', profile.university, '2023–present'],
+  ['MSc in Mechanical Engineering', 'University of Guilan', '2019–2022'],
+  ['BSc in Mechanical Engineering', 'Islamic Azad University', '2013–2018'],
+];
+
+export const awards = [
+  'IEEE Human-Centric AI Summer School Scholarship, 2024',
+  'ARC Postgraduate Research Stipend and QUT Postgraduate Research Award',
+  'QUT Runner-up, Visualise Your Thesis Competition, 2023',
+];
+
 export const timeline = [
   [
     "Jan 2025 - Present",

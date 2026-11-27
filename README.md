@@ -1,6 +1,6 @@
 # Ashkan Yousefi Zadeh
 
-Research portfolio for [ashk4n.me](https://ashk4n.me), built with Next.js, Tailwind CSS and Motion. The layout adapts the split hero, theme switcher and featured project cards from the [CodeBucks portfolio starter](https://github.com/codebucks27/Next.js-Developer-Portfolio-Starter-Code).
+Research portfolio for [ashk4n.me](https://ashk4n.me), built with Next.js. The design ports the [MIT-licensed theme from Quilee Simeon’s portfolio](https://github.com/qsimeon/qsimeon.github.io), including the design tokens, hero animation, and editorial layout. See [LICENSE-qsimeon](LICENSE-qsimeon) for its licence.
 
 ## Local development
 

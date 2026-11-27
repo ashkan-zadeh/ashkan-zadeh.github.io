@@ -1,84 +1,109 @@
-import { BrainCircuit, Database, MapPin, Route } from 'lucide-react';
+import { BookOpen, GraduationCap, MapPin } from 'lucide-react';
+import Image from 'next/image';
+import Link from 'next/link';
 import news from '../../data/news.json';
+import HeroNetwork from '../components/hero-network';
 import LegacyHomeLinks from '../components/legacy-home-links';
-import { Action, NewsList, ProjectCard, PublicationList, ResearchPhoto, SectionHeading } from '../components/portfolio';
-import { profile, projects, publications } from '../lib/portfolio';
+import { Action, NewsList, ProjectCard, PublicationList, SectionHeading } from '../components/portfolio';
+import { awards, education, profile, projects, publications, timeline } from '../lib/portfolio';
 
 export const metadata = {
   alternates: { canonical: '/' },
 };
 
-const researchAreas = [
-  ['Explainable AI', 'Vision-language models and explanation design', BrainCircuit],
-  ['Multimodal data', 'Naturalistic driving datasets and sensor fusion', Database],
-  ['Autonomous driving', 'Human factors and safety-critical systems', Route],
-];
+const [automotive, vehicleSociety, teaching, doctoral] = timeline;
+const careerHighlights = [doctoral, teaching, automotive, vehicleSociety];
 
 export default function Home() {
   const [narrate, ...otherProjects] = projects;
   return (
-    <div className="shell">
+    <>
       <LegacyHomeLinks />
       <section className="home-hero" id="about">
-        <div className="hero-copy">
-          <p className="eyebrow hero-eyebrow">Computer Science PhD <span>·</span> QUT</p>
-          <h1>Ashkan<br />Yousefi Zadeh<span>.</span></h1>
-          <p className="hero-role">Applied AI researcher in autonomous driving.</p>
-          <p className="hero-description">
-            I study how automated vehicles can use what they see to explain their decisions in language people understand.
+        <HeroNetwork />
+        <div className="shell hero-inner">
+          <Link className="now-pill" href="/about/">
+            <span className="hero-avatar">
+              <Image src={profile.image} alt="" width={40} height={30} />
+            </span>
+            <span className="status-dot" aria-hidden="true" />
+            <span>PhD candidate at <strong>QUT</strong></span>
+          </Link>
+          <h1 className="hero-title">Explainable AI for <em>autonomous driving.</em></h1>
+          <p className="hero-lede">
+            I’m <strong>{profile.name}</strong>. I combine multimodal driving data, vision-language models, and human factors to help automated vehicles explain their decisions in natural language.
           </p>
-          <div className="actions">
+          <div className="actions hero-actions">
             <Action href="/projects/" variant="primary">View research</Action>
-            <Action href={profile.cv} icon="download" variant="secondary" download>Download CV</Action>
+            <Action href="/publications/" variant="secondary" icon={null}>Publications</Action>
+            <Action href="/cv/" icon={null}>CV</Action>
           </div>
-          <p className="location"><MapPin size={15} aria-hidden="true" /> {profile.location}</p>
-        </div>
-        <ResearchPhoto />
-      </section>
-
-      <section className="focus-strip" aria-label="Research areas">
-        {researchAreas.map(([title, description, Icon]) => (
-          <div className="focus-item" key={title}>
-            <Icon size={23} strokeWidth={1.65} aria-hidden="true" />
-            <div><h2>{title}</h2><p>{description}</p></div>
-          </div>
-        ))}
-      </section>
-
-      <section className="home-section" id="research">
-        <SectionHeading title="Selected research"><Action href="/projects/">All projects</Action></SectionHeading>
-        <div className="project-grid">
-          <ProjectCard featured project={narrate} />
-          {otherProjects.slice(0, 2).map((project) => <ProjectCard key={project.id} project={project} />)}
+          <ul className="hero-meta">
+            <li><MapPin size={15} aria-hidden="true" /> {profile.location}</li>
+            <li><GraduationCap size={16} aria-hidden="true" /> Computer Science PhD</li>
+            <li><BookOpen size={15} aria-hidden="true" /> <a href={profile.centreUrl}>ARC Training Centre for Automated Vehicles (AVR3)</a></li>
+          </ul>
         </div>
       </section>
 
-      <section className="home-section" id="publications">
-        <SectionHeading title="Recent publications">
-          <Action href="/publications/">All publications</Action>
-        </SectionHeading>
-        <PublicationList publications={publications.slice(0, 3)} compact />
-      </section>
+      <div className="shell">
+        <section className="home-section" id="research">
+          <SectionHeading eyebrow="Research projects" title={<>Selected <em>work.</em></>}>
+            <Action href="/projects/">All projects</Action>
+          </SectionHeading>
+          <div className="project-grid home-projects">
+            <ProjectCard featured project={narrate} />
+            {otherProjects.slice(0, 4).map((project) => <ProjectCard key={project.id} project={project} />)}
+          </div>
+        </section>
 
-      <section className="home-section">
-        <SectionHeading title="Academic background"><Action href="/about/">About me</Action></SectionHeading>
-        <p className="entry-detail">I’m a PhD candidate at Queensland University of Technology and a researcher with the ARC Training Centre for Automated Vehicles in Rural and Remote Regions (AVR3).</p>
-        <nav className="section-links" aria-label="Academic background">
-          <Action href="/about/#skills">Skills and tools</Action>
-          <Action href="/about/#research-interests">Research interests</Action>
-          <Action href="/about/#experience">Experience</Action>
-          <Action href="/about/#research-life">Research in the field</Action>
-          <Action href="/lectures/">Lectures</Action>
-          <Action href="/about/#videos">Videos</Action>
-        </nav>
-      </section>
+        <ul className="recognition" aria-label="Selected recognition">
+          {awards.map((award) => <li key={award}>{award}</li>)}
+        </ul>
 
-      <section className="home-section" id="news">
-        <SectionHeading title="AI and mobility news">
-          <Action href="/news-archive/">News archive</Action>
-        </SectionHeading>
-        <NewsList items={news.items.slice(0, 10)} />
-      </section>
-    </div>
+        <section className="home-section" id="path">
+          <SectionHeading eyebrow="Academic background" title={<>Experience and <em>education.</em></>}>
+            <Action href="/cv/">Full CV</Action>
+          </SectionHeading>
+          <ol className="career-list">
+            {careerHighlights.map(([period, title, description]) => (
+              <li key={title}>
+                <span className="career-date">{period}</span>
+                <strong>{title}</strong>
+                <span className="career-detail">{description}</span>
+              </li>
+            ))}
+            {education.slice(1).map(([degree, university, period]) => (
+              <li key={degree}>
+                <span className="career-date">{period}</span>
+                <strong>{degree}</strong>
+                <span className="career-detail">{university}</span>
+              </li>
+            ))}
+          </ol>
+          <nav className="section-links" aria-label="Academic background">
+            <Action href="/about/#skills">Skills and tools</Action>
+            <Action href="/about/#research-interests">Research interests</Action>
+            <Action href="/about/#research-life">Research in the field</Action>
+            <Action href="/lectures/">Lectures</Action>
+            <Action href="/about/#videos">Videos</Action>
+          </nav>
+        </section>
+
+        <section className="home-section" id="publications">
+          <SectionHeading eyebrow="Papers" title={<>Recent <em>publications.</em></>}>
+            <Action href="/publications/">All publications</Action>
+          </SectionHeading>
+          <PublicationList publications={publications.slice(0, 3)} compact />
+        </section>
+
+        <section className="home-section" id="news">
+          <SectionHeading eyebrow="News feed" title={<>AI and <em>mobility news.</em></>}>
+            <Action href="/news-archive/">News archive</Action>
+          </SectionHeading>
+          <NewsList items={news.items.slice(0, 10)} />
+        </section>
+      </div>
+    </>
   );
 }

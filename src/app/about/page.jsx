@@ -1,25 +1,13 @@
 import Image from 'next/image';
 import { Action, PageHeading, PhotoFigure, ResearchPhoto, YouTubeVideo } from '../../components/portfolio';
 import ResearchActivities from '../../components/research-activities';
-import { asset, profile, supervisors, timeline } from '../../lib/portfolio';
+import { asset, awards, education, profile, supervisors, timeline } from '../../lib/portfolio';
 
 export const metadata = {
   title: 'About',
   description: 'Research background, experience, teaching, and education of Ashkan Yousefi Zadeh.',
   alternates: { canonical: '/about/' },
 };
-
-const education = [
-  ['PhD in Computer Science', 'Queensland University of Technology · 2023–present'],
-  ['MSc in Mechanical Engineering', 'University of Guilan · 2019–2022'],
-  ['BSc in Mechanical Engineering', 'Islamic Azad University · 2013–2018'],
-];
-
-const awards = [
-  'IEEE Human-Centric AI Summer School Scholarship, 2024',
-  'ARC Postgraduate Research Stipend and QUT Postgraduate Research Award',
-  'QUT Runner-up, Visualise Your Thesis Competition, 2023',
-];
 
 const researchInterests = [
   ['Automated vehicles and computer vision', 'Perception, scene understanding, sensor evidence, and driving context.', 'concept-computer-vision-av.jpg'],
@@ -41,7 +29,7 @@ const sectionLinks = [
 export default function About() {
   return (
     <div className="shell inner-page">
-      <PageHeading title="About me" eyebrow="Ashkan Yousefi Zadeh" />
+      <PageHeading title={<>About <em>me.</em></>} eyebrow="Ashkan Yousefi Zadeh" />
       <section className="about-intro" id="bio">
         <div className="prose">
           <p className="lead">I’m a Computer Science PhD candidate at <a href={profile.universityUrl}>{profile.university}</a> and a researcher with the <a href={profile.centreUrl}>ARC Training Centre for Automated Vehicles in Rural and Remote Regions (AVR3)</a>.</p>
@@ -129,8 +117,8 @@ export default function About() {
         <div>
           <h2>Education</h2>
           <ul className="simple-list">
-            {education.map(([degree, university]) => (
-              <li key={degree}><h3>{degree}</h3><p>{university}</p></li>
+            {education.map(([degree, university, period]) => (
+              <li key={degree}><h3>{degree}</h3><p>{university} · {period}</p></li>
             ))}
           </ul>
         </div>

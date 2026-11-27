@@ -1,8 +1,11 @@
-import '@fontsource-variable/manrope';
+import '@fontsource-variable/geist';
+import '@fontsource-variable/geist-mono';
+import '@fontsource/instrument-serif/latin-400-italic.css';
 import Link from 'next/link';
 import Navigation, { SocialLinks } from '../components/navigation';
 import { Action } from '../components/portfolio';
 import { profile } from '../lib/portfolio';
+import './theme.css';
 import './globals.css';
 
 const description = 'Ashkan Yousefi Zadeh is a computer science researcher at QUT working on explainable AI, multimodal data, and autonomous driving.';
@@ -57,18 +60,19 @@ export default function RootLayout({ children }) {
         <footer className="site-footer" id="contact">
           <div className="shell">
             <div className="footer-contact">
-              <div>
-                <h2>Get in touch</h2>
-                <p>For research collaborations, speaking, or questions about my work.</p>
-              </div>
+              <h2>Get in <em>touch.</em></h2>
+              <p>I’m happy to hear from researchers and teams working on explainable AI, multimodal data, or automated driving.</p>
               <div className="actions">
                 <Action href={`mailto:${profile.email}`} icon="email" variant="primary">{profile.email}</Action>
-                <Action href={profile.cv} icon="download" variant="secondary" download>Download CV</Action>
+                <Action href={profile.github} icon="external" variant="secondary">GitHub</Action>
+                <Action href={profile.linkedin} icon="external" variant="secondary">LinkedIn</Action>
+                <Action href={profile.scholar} icon="external" variant="secondary">Google Scholar</Action>
               </div>
             </div>
             <div className="footer-bar">
               <p>{profile.name} <span>·</span> {profile.location}</p>
               <nav aria-label="Footer navigation">
+                <Link href="/cv/">CV</Link>
                 <Link href="/lectures/">Lectures</Link>
                 <Link href="/news-archive/">News archive</Link>
               </nav>
