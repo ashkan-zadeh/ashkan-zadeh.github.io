@@ -20,6 +20,18 @@ export const metadata = {
   },
 };
 
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profile.name,
+  alternateName: 'Ashkan Y. Zadeh',
+  url: metadata.metadataBase.href,
+  image: new URL(profile.image, metadata.metadataBase).href,
+  jobTitle: 'PhD Researcher in Applied AI',
+  affiliation: { '@type': 'CollegeOrUniversity', name: profile.university, url: profile.universityUrl },
+  sameAs: [profile.scholar, profile.github, profile.linkedin],
+};
+
 const themeScript = `
   (() => {
     let theme;
@@ -34,7 +46,10 @@ const themeScript = `
 export default function RootLayout({ children }) {
   return (
     <html lang="en-AU" suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
+      </head>
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
         <Navigation />
@@ -46,7 +61,10 @@ export default function RootLayout({ children }) {
                 <h2>Get in touch</h2>
                 <p>For research collaborations, speaking, or questions about my work.</p>
               </div>
-              <Action href={`mailto:${profile.email}`} icon="email" variant="primary">{profile.email}</Action>
+              <div className="actions">
+                <Action href={`mailto:${profile.email}`} icon="email" variant="primary">{profile.email}</Action>
+                <Action href={profile.cv} icon="download" variant="secondary" download>Download CV</Action>
+              </div>
             </div>
             <div className="footer-bar">
               <p>{profile.name} <span>·</span> {profile.location}</p>
@@ -54,7 +72,7 @@ export default function RootLayout({ children }) {
                 <Link href="/lectures/">Lectures</Link>
                 <Link href="/news-archive/">News archive</Link>
               </nav>
-              <SocialLinks />
+              <SocialLinks includeYouTube />
             </div>
           </div>
         </footer>

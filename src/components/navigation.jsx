@@ -1,6 +1,6 @@
 'use client';
 
-import { GraduationCap, Github, Linkedin, Menu, Moon, Sun, X } from 'lucide-react';
+import { GraduationCap, Github, Linkedin, Menu, Moon, Sun, X, Youtube } from 'lucide-react';
 import { LayoutGroup, MotionConfig, motion } from 'motion/react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -20,10 +20,13 @@ const socials = [
   ['LinkedIn', profile.linkedin, Linkedin],
 ];
 
-export function SocialLinks() {
+export function SocialLinks({ includeYouTube = false }) {
+  const links = includeYouTube
+    ? [...socials, ['YouTube thesis presentation', profile.youtube, Youtube]]
+    : socials;
   return (
     <div className="social-links">
-      {socials.map(([label, href, Icon]) => (
+      {links.map(([label, href, Icon]) => (
         <a aria-label={label} className="icon-button" href={href} key={label} title={label}>
           <Icon size={19} strokeWidth={1.8} />
         </a>

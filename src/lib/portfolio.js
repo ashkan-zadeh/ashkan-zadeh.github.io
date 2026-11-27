@@ -2,6 +2,12 @@ export const profile = {
   name: 'Ashkan Yousefi Zadeh',
   email: 'ashkan.zadeh@qut.edu.au',
   location: 'Brisbane, Australia',
+  university: 'Queensland University of Technology',
+  universityUrl: 'https://www.qut.edu.au/',
+  centreUrl: 'https://avr3.org.au/',
+  youtube: 'https://www.youtube.com/watch?v=gLMgbKoO8_U',
+  skills: ['Machine learning', 'Deep learning', 'Vision-language models', 'NLP', 'Human factors', 'Autonomous vehicles'],
+  tools: ['Python', 'PyTorch', 'MongoDB', 'ROS 2', 'PostgreSQL', 'spaCy', 'Redis', 'Elasticsearch', 'Docker'],
   image: '/asset/img/ashkan-profile.jpg',
   cv: '/asset/img/Ashkan_CV_Sept_2026_Job.pdf',
   github: 'https://github.com/ashkan-zadeh',
@@ -46,6 +52,7 @@ export const publications = [
     "Ashkan Yousefi Zadeh, Zishuo Zhu, Xiaomeng Li, Andry Rakotonirainy, Sebastien Glaser, Ronald Schroeter, Patricia Delhomme, and Zahra Mehraban.",
     "narrate/narrate_sample.webp",
     "https://arxiv.org/abs/2608.14767",
+    "/asset/pdf/narrate-poster-drivex.pdf",
   ],
   [
     "2026",
@@ -70,6 +77,7 @@ export const publications = [
     "Ashkan Yousefi Zadeh, Xiaomeng Li, Andry Rakotonirainy, Ronald Schroeter, and Sebastien Glaser.",
     "psylingxav-thumbnail.png",
     "https://ceur-ws.org/Vol-4017/paper_14.pdf",
+    "/asset/pdf/psylingxav-poster.pdf",
   ],
   [
     "2024",
@@ -114,7 +122,7 @@ export const timeline = [
     "Apr 2022 - Present",
     "Peer Reviewer",
     "Reviewing for IEEE Transactions on Intelligent Transportation Systems, IEEE Access, and Transportation Research Part F: Traffic Psychology and Behaviour (Elsevier).",
-    "/asset/pdf/Certificate_TRF_Recognised.pdf",
+    ["/asset/pdf/Certificate_TRF_Recognised.pdf", "certificate-trf-1.png"],
   ],
   [
     "Nov 2022 - Mar 2023",

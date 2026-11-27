@@ -51,6 +51,18 @@ export function ResearchPhoto({ portrait = false }) {
   );
 }
 
+export function PhotoFigure({ photo, alt, caption, sizes = '(max-width: 540px) 92vw, 44vw' }) {
+  const src = asset(photo);
+  return (
+    <figure className="detail-figure">
+      <a href={src} aria-label={`View full-size image of ${alt}`}>
+        <Image src={src} alt={alt} fill sizes={sizes} />
+      </a>
+      {caption && <figcaption>{caption}</figcaption>}
+    </figure>
+  );
+}
+
 export function ProjectCard({ project, featured = false, heading: Heading = 'h3' }) {
   const isLocal = project.href.startsWith('/');
   return (
@@ -81,7 +93,7 @@ export function ProjectCard({ project, featured = false, heading: Heading = 'h3'
 export function PublicationList({ publications, compact = false, heading: Heading = 'h3' }) {
   return (
     <ul className="entry-list">
-      {publications.map(([year, venue, title, authors, photo, url]) => (
+      {publications.map(([year, venue, title, authors, photo, url, poster]) => (
         <li className={`publication-item${compact ? ' publication-compact' : ''}`} key={title}>
           {!compact && (
             <div className="publication-thumb">
@@ -92,6 +104,7 @@ export function PublicationList({ publications, compact = false, heading: Headin
             <p className="eyebrow">{venue} · {year}</p>
             <Heading><a href={url}>{title}<ArrowUpRight size={18} aria-hidden="true" /></a></Heading>
             {!compact && <p className="entry-detail">{authors}</p>}
+            {!compact && poster && <Action href={poster} icon="external">View poster</Action>}
           </div>
         </li>
       ))}
@@ -114,12 +127,13 @@ export function formatDate(date) {
 export function NewsList({ items, heading: Heading = 'h3' }) {
   return (
     <ul className="entry-list news-list">
-      {items.map(({ title, url, published, source }) => {
+      {items.map(({ title, url, published, source, category, summary }) => {
         const date = formatDate(published);
         return (
           <li key={url}>
-            <p className="eyebrow">{source}{date && <> · <time dateTime={published}>{date}</time></>}</p>
+            <p className="eyebrow">{source}{category && ` · ${category.replaceAll("-", " ")}`}{date && <> · <time dateTime={published}>{date}</time></>}</p>
             <Heading><a href={url}>{title}<ArrowUpRight size={16} aria-hidden="true" /></a></Heading>
+            {summary && <p className="entry-detail">{summary}</p>}
           </li>
         );
       })}

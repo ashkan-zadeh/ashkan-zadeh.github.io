@@ -21,7 +21,7 @@ export default function Home() {
       <LegacyHomeLinks />
       <section className="home-hero" id="about">
         <div className="hero-copy">
-          <p className="eyebrow hero-eyebrow">Computer Science <span>·</span> QUT</p>
+          <p className="eyebrow hero-eyebrow">Computer Science PhD <span>·</span> QUT</p>
           <h1>Ashkan<br />Yousefi Zadeh<span>.</span></h1>
           <p className="hero-role">Applied AI researcher in autonomous driving.</p>
           <p className="hero-description">
@@ -60,11 +60,24 @@ export default function Home() {
         <PublicationList publications={publications.slice(0, 3)} compact />
       </section>
 
+      <section className="home-section">
+        <SectionHeading title="Academic background"><Action href="/about/">About me</Action></SectionHeading>
+        <p className="entry-detail">I’m a PhD candidate at Queensland University of Technology and a researcher with the ARC Training Centre for Automated Vehicles in Rural and Remote Regions (AVR3).</p>
+        <nav className="section-links" aria-label="Academic background">
+          <Action href="/about/#skills">Skills and tools</Action>
+          <Action href="/about/#research-interests">Research interests</Action>
+          <Action href="/about/#experience">Experience</Action>
+          <Action href="/about/#research-life">Research in the field</Action>
+          <Action href="/lectures/">Lectures</Action>
+          <Action href="/about/#videos">Videos</Action>
+        </nav>
+      </section>
+
       <section className="home-section" id="news">
         <SectionHeading title="AI and mobility news">
           <Action href="/news-archive/">News archive</Action>
         </SectionHeading>
-        <NewsList items={news.items.slice(0, 4)} />
+        <NewsList items={news.items.slice(0, 10)} />
       </section>
     </div>
   );
