@@ -30,10 +30,11 @@ function along(from, to, fraction) {
 export function drawNeuralNetwork(context, bounds, seconds, theme) {
   const { x, y, width, height } = bounds;
   const colours = connectionColours[theme] ?? connectionColours.light;
+  const animationTime = seconds * .35;
   const spacing = height / 6;
-  const radius = Math.min(5.5, Math.max(1.8, spacing * .14));
+  const radius = Math.min(7.5, Math.max(2.3, spacing * .18));
   const layers = neuronCounts.map((count, layer) => Array.from({ length: count }, (_, i) => {
-    const drift = Math.sin(seconds * 1.8 + layer * 1.4 + i * .9) * spacing * .12;
+    const drift = Math.sin(animationTime * 1.8 + layer * 1.4 + i * .9) * spacing * .12;
     return [
       x + radius + layer * (width - radius * 2) / (neuronCounts.length - 1),
       y + height / 2 + (i - (count - 1) / 2) * spacing + drift,
@@ -45,15 +46,15 @@ export function drawNeuralNetwork(context, bounds, seconds, theme) {
     for (const [index, from] of layers[layer].entries()) {
       for (const [target, to] of layers[layer + 1].entries()) {
         context.globalAlpha = .23;
-        stroke(context, from, to, colours.wire, .85);
+        stroke(context, from, to, colours.wire, 1);
 
         if ((index + target + layer) % 3 !== 0) continue;
-        const phase = (seconds * .66 + layer * .31 + (index * 3 + target) * .11) % 1;
+        const phase = (animationTime * .66 + layer * .31 + (index * 3 + target) * .11) % 1;
         const lead = along(from, to, phase);
         const tail = along(from, to, Math.max(0, phase - .16));
         const accent = (index + layer) % 2 === 0 ? colours.pulse : colours.focus;
         context.globalAlpha = .69 * Math.min(1, phase * 7, (1 - phase) * 7);
-        stroke(context, tail, lead, accent, 1.65);
+        stroke(context, tail, lead, accent, 1.9);
         disk(context, ...lead, radius * .42, accent);
       }
     }
@@ -61,7 +62,7 @@ export function drawNeuralNetwork(context, bounds, seconds, theme) {
 
   for (const [layer, nodes] of layers.entries()) {
     for (const [index, node] of nodes.entries()) {
-      const activation = .5 + .5 * Math.sin(seconds * 4 - layer * 1.7 + index * .9);
+      const activation = .5 + .5 * Math.sin(animationTime * 4 - layer * 1.7 + index * .9);
       const accent = layer === layers.length - 1 ? colours.focus : colours.pulse;
       context.globalAlpha = .15 + activation * .18;
       disk(context, ...node, radius * (1.8 + activation * .95), accent);

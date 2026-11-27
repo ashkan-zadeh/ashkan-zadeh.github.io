@@ -166,10 +166,10 @@ export function mountDrivingScene(canvas) {
 
     context.clearRect(0, 0, width, height);
     drawNeuralNetwork(context, {
-      x: width * (narrow ? .42 : .48),
-      y: height * (narrow ? .14 : .22),
-      width: width * (narrow ? .49 : .37),
-      height: height * .54,
+      x: width * (narrow ? .30 : .41),
+      y: height * (narrow ? .085 : .14),
+      width: width * (narrow ? .65 : .47),
+      height: height * (narrow ? .65 : .70),
     }, seconds, theme);
 
     context.save();

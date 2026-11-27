@@ -322,10 +322,10 @@ export function drawPerceptionScene(canvas, view, theme, seconds, compact) {
   const detections = movingObjects(seconds);
 
   drawNeuralNetwork(context, {
-    x: compact ? 36 : 41,
-    y: compact ? 15 : 33,
-    width: 274,
-    height: compact ? 122 : 155,
+    x: compact ? 22 : 32,
+    y: compact ? 6 : 19,
+    width: compact ? 340 : 358,
+    height: compact ? 158 : 191,
   }, seconds, theme);
 
   context.save();
