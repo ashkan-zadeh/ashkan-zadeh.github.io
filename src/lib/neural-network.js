@@ -31,7 +31,7 @@ function along(from, to, fraction) {
 export function drawNeuralNetwork(context, bounds, seconds, theme) {
   const { x, y, width, height } = bounds;
   const colours = connectionColours[theme] ?? connectionColours.light;
-  const animationTime = seconds * .20;
+  const animationTime = seconds * .08;
   const neuronCounts = width < 480 ? narrowLayers : wideLayers;
   const spacing = height / (neuronCounts[1] - .7);
   const radius = Math.min(9.5, width * .028, spacing * .18);

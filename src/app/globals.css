@@ -128,7 +128,7 @@ h1, h2, h3 { text-wrap: balance; }
   width: 100%;
   height: calc(100dvh - var(--header-h));
   pointer-events: none;
-  opacity: .36;
+  opacity: .1;
 }
 
 .home-hero {
