@@ -37,10 +37,10 @@ export default function Home() {
             </p>
             <h1 className="hero-title">
               <span>Explainable and human-centred AI</span>{' '}
-              <em>for automated vehicles.</em>
+              <em>for intelligent systems.</em>
             </h1>
             <p className="hero-lede">
-              I’m <strong>{profile.name}</strong>. I combine multimodal driving data, vision-language models, and human factors to help automated vehicles explain their decisions in natural language.
+              I’m <strong>{profile.name}</strong>. I develop methods that help people understand and evaluate AI decisions across applications. My current research focuses on automated vehicles and combines multimodal driving data, vision-language models, and human factors.
             </p>
             <div className="actions hero-actions">
               <Action href="/projects/" variant="primary">View research</Action>

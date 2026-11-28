@@ -10,7 +10,7 @@ import { profile } from '../lib/portfolio';
 import './theme.css';
 import './globals.css';
 
-const description = 'Ashkan Yousefi Zadeh is a computer science researcher at QUT working on explainable AI, multimodal data, and autonomous driving.';
+const description = 'Ashkan Yousefi Zadeh researches explainable and human-centred AI for intelligent systems at QUT, with a current focus on automated vehicles.';
 
 export const metadata = {
   metadataBase: new URL('https://ashk4n.me'),
