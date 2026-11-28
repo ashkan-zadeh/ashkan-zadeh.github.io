@@ -175,7 +175,11 @@ h1, h2, h3 { text-wrap: balance; }
 .hero-inner {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(10rem, 19vw, 17rem);
+  /* Keep the portrait beside the road as the shell and viewport widths change. */
+  grid-template-columns:
+    minmax(0, 1fr)
+    clamp(10rem, 19vw, 17rem)
+    clamp(1.5rem, calc(50% - 33vw + 1rem), 12rem);
   align-items: start;
   gap: clamp(1.5rem, 3vw, 3.2rem);
 }
