@@ -119,6 +119,18 @@ h1, h2, h3 { text-wrap: balance; }
   text-transform: uppercase;
 }
 
+.site-main { position: relative; isolation: isolate; }
+
+.viewport-network {
+  position: fixed;
+  z-index: -1;
+  inset: var(--header-h) 0 auto;
+  width: 100%;
+  height: calc(100dvh - var(--header-h));
+  pointer-events: none;
+  opacity: .59;
+}
+
 .home-hero {
   position: relative;
   isolation: isolate;
@@ -208,11 +220,11 @@ h1, h2, h3 { text-wrap: balance; }
 .status-dot { width: .42rem; height: .42rem; border-radius: 50%; background: var(--signal); flex: none; }
 
 .hero-title {
-  font-size: var(--text-hero);
-  line-height: .99;
-  letter-spacing: -.06em;
+  font-size: clamp(2.65rem, 4.4vw, 4.7rem);
+  line-height: 1.03;
+  letter-spacing: -.055em;
   font-weight: 600;
-  text-wrap: initial;
+  text-wrap: balance;
   max-width: 60rem;
   margin: 1.65rem 0 1.55rem;
 }
@@ -224,7 +236,7 @@ h1, h2, h3 { text-wrap: balance; }
   font-style: italic;
   letter-spacing: -.015em;
 }
-.hero-title em { display: block; }
+.hero-title span, .hero-title em { display: block; }
 
 .hero-lede { max-width: 52ch; text-wrap: pretty; color: var(--muted); font-size: var(--text-lg); line-height: 1.65; }
 .hero-lede strong { color: var(--ink); font-weight: 600; }
@@ -756,7 +768,7 @@ h1, h2, h3 { text-wrap: balance; }
   .hero-inner { grid-template-columns: 1fr; gap: 1.15rem; }
   .hero-copy, .hero-portrait { grid-column: auto; grid-row: auto; }
   .hero-portrait { width: clamp(6.75rem, 24vw, 9rem); margin: 0; }
-  .hero-title { font-size: clamp(2.9rem, 7.8vw, 4.5rem); }
+  .hero-title { font-size: clamp(2.65rem, 6.7vw, 3.8rem); }
   .hero-canvas { mask-image: linear-gradient(100deg, transparent 41%, rgb(0 0 0 / 24%) 67%, rgb(0 0 0 / 72%) 93%); }
   .hero-meta { column-gap: .85rem; }
   .research-photo { max-width: 32rem; }
@@ -776,7 +788,7 @@ h1, h2, h3 { text-wrap: balance; }
 
 @media (max-width: 540px) {
   .brand { font-size: .87rem; }
-  .hero-title { font-size: clamp(2.4rem, 9vw, 3.2rem); }
+  .hero-title { font-size: clamp(2.1rem, 8.5vw, 3.05rem); }
   .hero-meta { display: grid; gap: .55rem; }
   .hero-lede { font-size: 1.05rem; }
   .section-heading { align-items: flex-start; }

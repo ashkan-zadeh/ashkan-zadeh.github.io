@@ -35,7 +35,10 @@ export default function Home() {
               <span className="status-dot" aria-hidden="true" />
               <span>PhD candidate at <strong>QUT</strong></span>
             </p>
-            <h1 className="hero-title">Explainable AI for <em>autonomous driving.</em></h1>
+            <h1 className="hero-title">
+              <span>Explainable and human-centred AI</span>{' '}
+              <em>for automated vehicles.</em>
+            </h1>
             <p className="hero-lede">
               I’m <strong>{profile.name}</strong>. I combine multimodal driving data, vision-language models, and human factors to help automated vehicles explain their decisions in natural language.
             </p>

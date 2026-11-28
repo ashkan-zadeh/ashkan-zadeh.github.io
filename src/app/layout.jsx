@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { BackgroundPlayback } from '../components/background-playback';
 import Navigation, { SocialLinks } from '../components/navigation';
 import { Action } from '../components/portfolio';
+import ViewportNetwork from '../components/viewport-network';
 import { profile } from '../lib/portfolio';
 import './theme.css';
 import './globals.css';
@@ -58,7 +59,10 @@ export default function RootLayout({ children }) {
         <a className="skip-link" href="#main">Skip to content</a>
         <Navigation />
         <BackgroundPlayback>
-          <main id="main">{children}</main>
+          <main className="site-main" id="main">
+            <ViewportNetwork />
+            {children}
+          </main>
         </BackgroundPlayback>
         <footer className="site-footer" id="contact">
           <div className="shell">

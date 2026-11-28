@@ -1,4 +1,5 @@
-const neuronCounts = [3, 5, 5, 3];
+const wideLayers = [5, 7, 7, 5];
+const narrowLayers = [4, 6, 6, 4];
 const connectionColours = {
   light: { wire: '#617d7b', pulse: '#167e73', focus: '#a26c14' },
   dark: { wire: '#669997', pulse: '#72ddcb', focus: '#efc476' },
@@ -31,8 +32,9 @@ export function drawNeuralNetwork(context, bounds, seconds, theme) {
   const { x, y, width, height } = bounds;
   const colours = connectionColours[theme] ?? connectionColours.light;
   const animationTime = seconds * .35;
-  const spacing = height / 6;
-  const radius = Math.min(7.5, Math.max(2.3, spacing * .18));
+  const neuronCounts = width < 480 ? narrowLayers : wideLayers;
+  const spacing = height / (neuronCounts[1] - .7);
+  const radius = Math.min(9.5, width * .028, spacing * .18);
   const layers = neuronCounts.map((count, layer) => Array.from({ length: count }, (_, i) => {
     const drift = Math.sin(animationTime * 1.8 + layer * 1.4 + i * .9) * spacing * .12;
     return [

@@ -1,5 +1,3 @@
-import { drawNeuralNetwork } from './neural-network';
-
 // Illustrative camera views. The geometry and labels describe a synthetic scene.
 export const sceneWidth = 822;
 export const sceneHeight = 225;
@@ -320,13 +318,6 @@ export function drawPerceptionScene(canvas, view, theme, seconds, compact) {
   const segmented = combined || view === 'segmentation';
   const attention = combined || view === 'attention';
   const detections = movingObjects(seconds);
-
-  drawNeuralNetwork(context, {
-    x: compact ? 22 : 32,
-    y: compact ? 6 : 19,
-    width: compact ? 340 : 358,
-    height: compact ? 158 : 191,
-  }, seconds, theme);
 
   context.save();
   context.translate(compact ? 0 : 223, 22);

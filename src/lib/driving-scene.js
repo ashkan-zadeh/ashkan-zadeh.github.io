@@ -1,5 +1,4 @@
 import { mountCanvasAnimation } from './canvas-animation';
-import { drawNeuralNetwork } from './neural-network';
 
 // Decorative top-down driving scene. Coordinates and returns are illustrative.
 const palette = {
@@ -165,13 +164,6 @@ export function mountDrivingScene(canvas) {
     const reach = narrow ? 101 : 156;
 
     context.clearRect(0, 0, width, height);
-    drawNeuralNetwork(context, {
-      x: width * (narrow ? .30 : .41),
-      y: height * (narrow ? .085 : .14),
-      width: width * (narrow ? .65 : .47),
-      height: height * (narrow ? .65 : .70),
-    }, seconds, theme);
-
     context.save();
     context.translate(width * (narrow ? .81 : .83), height * .5);
     context.rotate(narrow ? .2 : .29);
