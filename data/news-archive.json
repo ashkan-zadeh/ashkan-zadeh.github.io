@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-28T15:36:20.674542Z",
+  "updated_at": "2026-11-29T15:38:08.045801Z",
   "items": [
+    {
+      "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+      "topic": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW1ZT25rWmU5YkRYRnRfWWsycFpOU0xXcnFMYUtJeGFxOHJPRElLTmx3VERYNUNOT0dRVXAzN3J4VkVEVFRwQXVfUHRCZ3Q0bWc3a2ZJWkZCcWlKSUJLRzZWWVBPT01VSmxmakNNaFN3eHNwVzgteWM4UlJBclg3YzF6cVItQzR3bThEbTJCTUNFcTAweG1RbnZRbnM1SE9HYVhDdWtGSmEtYjE4b0FkT3Y5RlNqaW5PSnVB?oc=5",
+      "source": "Reuters",
+      "published": "2026-11-27T07:03:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from Reuters as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
+    },
     {
       "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
       "topic": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
