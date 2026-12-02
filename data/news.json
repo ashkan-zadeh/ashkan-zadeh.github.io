@@ -1,27 +1,38 @@
 {
-  "generated_at": "2026-11-30T19:20:41.298999Z",
+  "generated_at": "2026-12-02T02:43:02.251136Z",
   "items": [
     {
-      "title": "EU postpones discussion to approve Tesla's self-driving tech",
-      "topic": "EU postpones discussion to approve Tesla's self-driving tech",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2Y4eUpOVTVYVmhONGo0aGJyUF8yYXlZb3hCR3E4UGxUMk4xT08yTjlRSThYaEROejVsaVRhdjlFOEZpNmNYbVhUa1puUGxRLVIyT2NkejFuWjF5emVLeVY3V0EtQV9lVTRXZ3MzOEE4WndGdDBfcXhmcGwtRlI2bEUzR2pPNnBkUnJMTjNwMXFsYTRJNGRPWXU1LVJLSjc5ZDR6M3RlNFJwZVBzaGc0RnVha2FCREVZMTdtMEpMRQ?oc=5",
+      "title": "South Korea launches package to bolster locally made EVs and autonomous vehicles",
+      "topic": "South Korea launches package to bolster locally made EVs and autonomous vehicles",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWi1wSEJkc0tyWkZIaU9XZ0NlMjlDUVB2RXJQMmJwaHNhM0xPcjc2VXZEV2lHMW0yM0JaRjNQdHg0eDN6LUhpZVdoZnBjcVFYOUFiVGh1NmRoeGhYMXhFWEd0OVQ5a0RfZkFlTWRvU3g3T0tLS09zWXFTMFpfMlgwYmZGb0ZHR1dUQUx1dERhbUY5YkNQblBzd3dHQXpQcEsxTUFNczA1cnlpOFNqVGZmZFduOHJEVjg0c2NRV3BVNHRMLVNGWXpzaVFTbDh1cFpmMnlwUG1MRlFodw?oc=5",
       "source": "Reuters",
-      "published": "2026-11-25T19:36:04Z",
+      "published": "2026-12-02T00:02:00Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
+      "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
+      "score": 51
     },
     {
-      "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-      "topic": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9maUhZb25EV3BKVGk3d0lDSE94T0k0X1hIMTdmOEo5TEdkMmdhQ1dNcDdQUXRETWdqLW1lVTNGUWd0bGZQLXNtMjFhQ2tvVkRacFpyYi1WZHE0QnB0ZHVLWDlwMnRXNnljQjZJM0VTQmt5SFFQYjRFVg?oc=5",
-      "source": "Electrek",
-      "published": "2026-11-26T14:36:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 43
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "topic": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5",
+      "source": "WIRED",
+      "published": "2026-12-01T17:35:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from WIRED as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "topic": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNldoQWR3ZUc1X185amtkYlBLYkJ1c2tFTFRJd1cwMGxGUjVCVEVDN2ttenZXdnFkeEphOEdGZEZqRmZXWjljYjFZNGsxcmxScVpYUFlQVkZ4R2dRWEc1R2x3ZXNGZzJYMkVrOXBuOVVXVXk4ZG1kaHQ0OG1hWXdieWI2VGRKSE11RGFLSnp0V1Mwa0NhU1RrYVZjR2RpZ1R3VjRQOWlHMA?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-01T08:30:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
@@ -35,59 +46,37 @@
       "score": 20
     },
     {
-      "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "topic": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-26T07:30:27Z",
-      "category": "ai",
-      "summary": "Headline tracked from Reuters as a recent AI signal.",
-      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
-      "score": 20
+      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "published": "2026-12-02T02:42:49.366325Z",
+      "category": "journal-rss",
+      "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
+      "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
+      "score": 57
     },
     {
-      "title": "PODCAST: Where the artificial intelligence boom goes next",
-      "topic": "PODCAST: Where the artificial intelligence boom goes next",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEZIcEhfemdqeHAyVmpEVnRwenVHTDBPRFEtNXlCWDBOZ1YxcGtwZ25USkFKSnk0bFRIZkUwQmozLVctZ2pwQmQ2OG9iNng4eUpSblJPUEtwUllCei1nTk5QZ3dDRE1xOUtvMjY2MUFEeE5rV3hzYUdrMGNQUGdVcHdMMHN0OGNySThPaWp4cmM2WURmU0FNVzBkeWZuUy1uSWVCaA?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-23T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from Reuters as a recent AI signal.",
-      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
-      "score": 20
+      "title": "Retraction notice to “Vision-language model-based scene understanding and decision-making for autonomous vehicles with a tailored augmented reality vehicle-in-the-loop testing platform” [Trans. Res....",
+      "topic": "Retraction notice to “Vision-language model-based scene understanding and decision-making for autonomous vehicles with a tailored augmented reality vehicle-in-the-loop testing platform” [Trans. Res....",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006261?dgcid=rss_sd_all",
+      "source": "Transportation Research Part C: Emerging Technologies",
+      "published": "2026-12-02T02:42:48.296085Z",
+      "category": "journal-rss",
+      "summary": "Headline tracked from Transportation Research Part C: Emerging Technologies as a recent journal paper signal.",
+      "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
+      "score": 57
     },
     {
-      "title": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
-      "topic": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
-      "url": "https://arxiv.org/abs/2611.08441v1",
-      "source": "arXiv",
-      "published": "2026-11-05T18:33:58Z",
-      "category": "arxiv-explainability-av",
-      "summary": "Cyclist fatality rates remain high despite policy support for active travel, and autonomous vehicles add complexity to mixed traffic. Neither crash statistics nor multi-model detection pipelines scale to continuous monitoring of perceived safety along a route. We present an edge-assisted crowdsensing system: handlebar cameras supply street-level frames, a vision-language model (VLM) turns each frame into structured traffic attributes through a single prompt, and an explainable boosting machine (EBM) combines them with OpenStreetMap road infrastructure and on-bike kinematics to predict a crowdsourced 1-9 safety score.",
-      "abstract": "Cyclist fatality rates remain high despite policy support for active travel, and autonomous vehicles add complexity to mixed traffic. Neither crash statistics nor multi-model detection pipelines scale to continuous monitoring of perceived safety along a route. We present an edge-assisted crowdsensing system: handlebar cameras supply street-level frames, a vision-language model (VLM) turns each frame into structured traffic attributes through a single prompt, and an explainable boosting machine (EBM) combines them with OpenStreetMap road infrastructure and on-bike kinematics to predict a crowdsourced 1-9 safety score.",
-      "score": 69
-    },
-    {
-      "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
-      "topic": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
-      "url": "https://arxiv.org/abs/2611.16767v1",
-      "source": "arXiv",
-      "published": "2026-11-12T13:15:27Z",
-      "category": "arxiv-explainability-av",
-      "summary": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully...",
-      "abstract": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully curated driving videos spanning not only collision-related corner cases but also rare non-collision...",
-      "score": 67
-    },
-    {
-      "title": "Measuring the Reasoning-Action Coupling in Driving Vision-Language-Action Models through Counterfactuals",
-      "topic": "Measuring the Reasoning-Action Coupling in Driving Vision-Language-Action Models through Counterfactuals",
-      "url": "https://arxiv.org/abs/2610.30953v1",
-      "source": "arXiv",
-      "published": "2026-10-22T09:04:06Z",
-      "category": "arxiv-explainability-av",
-      "summary": "Driving vision-language-action (VLA) models bring an appealing form of explainability to a safety-critical domain, since a system that can state the reasons for its maneuvers offers the transparency that deployment and public trust in autonomous driving demand. These models read the world into language before they act on it, describing the scene and reasoning over it in text that ranges from chain-of-thought to multi-stage question answering on the way to a trajectory. That framing quietly assumes two separable properties, namely that the trajectory follows the generated reasoning and that the generated reasoning tracks the causes that actually produce the trajectory.",
-      "abstract": "Driving vision-language-action (VLA) models bring an appealing form of explainability to a safety-critical domain, since a system that can state the reasons for its maneuvers offers the transparency that deployment and public trust in autonomous driving demand. These models read the world into language before they act on it, describing the scene and reasoning over it in text that ranges from chain-of-thought to multi-stage question answering on the way to a trajectory. That framing quietly assumes two separable properties, namely that the trajectory follows the generated reasoning and that the generated reasoning tracks the causes that actually produce the trajectory.",
-      "score": 64
+      "title": "Refining the Invisible: Cooperative Occlusion-Aware Planning for Connected and Automated Vehicles via Reachability Analysis",
+      "topic": "Refining the Invisible: Cooperative Occlusion-Aware Planning for Connected and Automated Vehicles via Reachability Analysis",
+      "url": "http://ieeexplore.ieee.org/document/11666996",
+      "source": "IEEE Open Journal of Intelligent Transportation Systems",
+      "published": "2026-08-25T13:16:24Z",
+      "category": "journal-rss",
+      "summary": "Achieving safe and efficient navigation in urban environments, where occlusions frequently occur, remains a persistent challenge for autonomous driving. Cooperative perception (CP) provides an effective way to enhance perception and mitigate occlusions. Nevertheless, for collision avoidance with potential hidden traffic participants (TPs) within residual occlusions shared among multiple connected agents, most studies still follow the worst-case assumption, forcing agents to remain overly conservative.",
+      "abstract": "Achieving safe and efficient navigation in urban environments, where occlusions frequently occur, remains a persistent challenge for autonomous driving. Cooperative perception (CP) provides an effective way to enhance perception and mitigate occlusions. Nevertheless, for collision avoidance with potential hidden traffic participants (TPs) within residual occlusions shared among multiple connected agents, most studies still follow the worst-case assumption, forcing agents to remain overly conservative.",
+      "score": 57
     }
   ]
 }
