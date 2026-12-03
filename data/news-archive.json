@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:43:02.340206Z",
+  "updated_at": "2026-12-03T07:31:34.222064Z",
   "items": [
     {
       "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
@@ -24,6 +24,17 @@
       "score": 51
     },
     {
+      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "topic": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+      "url": "https://arxiv.org/abs/2612.02878v1",
+      "source": "arXiv",
+      "published": "2026-12-01T23:04:31Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging.",
+      "abstract": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging.",
+      "score": 68
+    },
+    {
       "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
       "topic": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5",
@@ -44,6 +55,17 @@
       "summary": "Headline tracked from TechCrunch as a recent AI signal.",
       "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
       "score": 20
+    },
+    {
+      "title": "Is Mercedes’ Collaborative Self Driving Approach Safer Than Tesla’s?",
+      "topic": "Is Mercedes’ Collaborative Self Driving Approach Safer Than Tesla’s?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EaVdqblFpM2tmSG9LUmhkUE9LN0J0OUhIZWJjLW0ySzNYY3FYRzl3OEowRzA4QzZpTVdOMENfMmtyTm5GWHE3YWlueE1xSEE1b1N0UXRYcXJSb28?oc=5",
+      "source": "IEEE Spectrum",
+      "published": "2026-12-01T08:00:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from IEEE Spectrum as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
     },
     {
       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
