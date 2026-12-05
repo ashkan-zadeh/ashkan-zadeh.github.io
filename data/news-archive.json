@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:55:45.932904Z",
+  "updated_at": "2026-12-05T15:41:53.291560Z",
   "items": [
     {
       "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
@@ -33,6 +33,17 @@
       "summary": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit this gap through Coarse-to-Refine (C2R), a trajectory self-refinement framework for driving VLA that completes refinement in a single autoregressive pass.",
       "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit this gap through Coarse-to-Refine (C2R), a trajectory self-refinement framework for driving VLA that completes refinement in a single autoregressive pass.",
       "score": 62
+    },
+    {
+      "title": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
+      "topic": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KMzN2ZjZDNkpFS29OXzhUN3daQWE3M0hrSzhUTGRXa0Y1TGJEM0JodzVFYU5RRkRIclB2RVJnWE4tYVlRVllpa2Z4OG5VVFEzMlFDbDIxTkZ5WEF5MERSeEdlaWQ5UDk3cHlKNnlvc3k5NVdU?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-03T00:03:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 51
     },
     {
       "title": "AI Safety Has a Lot to Learn From Aviation",
@@ -77,6 +88,17 @@
       "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging.",
       "abstract": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging.",
       "score": 68
+    },
+    {
+      "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "topic": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5",
+      "source": "VentureBeat",
+      "published": "2026-12-01T19:48:31Z",
+      "category": "ai",
+      "summary": "Headline tracked from VentureBeat as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
