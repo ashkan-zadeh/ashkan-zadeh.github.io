@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-05T15:41:53.150708Z",
+  "generated_at": "2026-12-06T15:43:55.153082Z",
   "items": [
     {
       "title": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
@@ -17,7 +17,7 @@ window.NEWS_FEED = {
       "topic": "South Korea launches package to bolster locally made EVs and autonomous vehicles",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWi1wSEJkc0tyWkZIaU9XZ0NlMjlDUVB2RXJQMmJwaHNhM0xPcjc2VXZEV2lHMW0yM0JaRjNQdHg0eDN6LUhpZVdoZnBjcVFYOUFiVGh1NmRoeGhYMXhFWEd0OVQ5a0RfZkFlTWRvU3g3T0tLS09zWXFTMFpfMlgwYmZGb0ZHR1dUQUx1dERhbUY5YkNQblBzd3dHQXpQcEsxTUFNczA1cnlpOFNqVGZmZFduOHJEVjg0c2NRV3BVNHRMLVNGWXpzaVFTbDh1cFpmMnlwUG1MRlFodw?oc=5",
       "source": "Reuters",
-      "published": "2026-12-02T00:23:33Z",
+      "published": "2026-12-02T00:02:00Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
       "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
