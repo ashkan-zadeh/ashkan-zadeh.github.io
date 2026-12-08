@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T19:43:03.807924Z",
+  "updated_at": "2026-12-08T18:35:50.581107Z",
   "items": [
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "topic": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
+      "source": "BBC",
+      "published": "2026-12-08T16:51:37Z",
+      "category": "ai",
+      "summary": "Headline tracked from BBC as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
     {
       "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
       "topic": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
@@ -22,6 +33,17 @@
       "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
       "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
       "score": 49
+    },
+    {
+      "title": "CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving",
+      "topic": "CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.09397v1",
+      "source": "arXiv",
+      "published": "2026-12-06T04:57:23Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Large language models (LLMs) provide a promising semantic interface for cooperative autonomous driving by enabling vehicles to negotiate high-level intentions in complex traffic scenarios. However, existing LLM-based driving systems still exhibit a consensus-to-execution gap. Consensus decisions specify the intended behavior but lack explicit stage-wise alignment with future trajectories and consequently provide limited guidance on how the waypoints should evolve.",
+      "abstract": "Large language models (LLMs) provide a promising semantic interface for cooperative autonomous driving by enabling vehicles to negotiate high-level intentions in complex traffic scenarios. However, existing LLM-based driving systems still exhibit a consensus-to-execution gap. Consensus decisions specify the intended behavior but lack explicit stage-wise alignment with future trajectories and consequently provide limited guidance on how the waypoints should evolve.",
+      "score": 59
     },
     {
       "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
