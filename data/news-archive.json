@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:09:02.416373Z",
+  "updated_at": "2026-12-10T22:53:23.316578Z",
   "items": [
     {
       "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning",
@@ -10,6 +10,28 @@
       "category": "automated-vehicles",
       "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
+    {
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "topic": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14725v1",
+      "source": "arXiv",
+      "published": "2026-12-09T10:19:49Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving.",
+      "abstract": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving.",
+      "score": 78
+    },
+    {
+      "title": "NEWSLETTER: Self-driving nations’ club",
+      "topic": "NEWSLETTER: Self-driving nations’ club",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkRLbGM1a0pGMjlwV0tzVVcxUk82Y1RYSlZxTGlSZFZKSERDYUd2a2dnOC12TFA5VkxrSDllamloenE4V0dVX0NoekI2ZTl3Q3pDZTJadVlSTWZ5Ynh1MVAySHZ1b3dLRFVUMU5WbzJYSVhFbTdwUmV1T1ZtSm1lS2M1T0dfTFBZOU9UbE5tVHc3TnhtVUE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-08T17:00:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
       "score": 49
     },
     {

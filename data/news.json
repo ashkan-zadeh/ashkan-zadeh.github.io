@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:09:02.275800Z",
+  "generated_at": "2026-12-10T22:53:23.200195Z",
   "items": [
     {
       "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning",
@@ -13,25 +13,25 @@
       "score": 49
     },
     {
-      "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-      "topic": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlSVzA0YnQ1dVl0VXcxekZZcGVUNnBwTEJnR3FCRUgzRWkwOWhjenpnVEpyR0ppMU02THRWWUt5ZzhxWkMtdDA0TGRZWEFTT1VuT2ZUbGIwaF90R0VRSzE2V3NVNWlRbk50ZGs4MEJvUEFxLVR5My1VWGw0Ynh5NzBsR3BQR1k?oc=5",
-      "source": "Electrek",
-      "published": "2026-12-07T16:07:00Z",
+      "title": "NEWSLETTER: Self-driving nations’ club",
+      "topic": "NEWSLETTER: Self-driving nations’ club",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkRLbGM1a0pGMjlwV0tzVVcxUk82Y1RYSlZxTGlSZFZKSERDYUd2a2dnOC12TFA5VkxrSDllamloenE4V0dVX0NoekI2ZTl3Q3pDZTJadVlSTWZ5Ynh1MVAySHZ1b3dLRFVUMU5WbzJYSVhFbTdwUmV1T1ZtSm1lS2M1T0dfTFBZOU9UbE5tVHc3TnhtVUE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-08T17:00:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
       "score": 49
     },
     {
-      "title": "Is Mercedes’ Collaborative Self Driving Approach Safer Than Tesla’s?",
-      "topic": "Is Mercedes’ Collaborative Self Driving Approach Safer Than Tesla’s?",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EaVdqblFpM2tmSG9LUmhkUE9LN0J0OUhIZWJjLW0ySzNYY3FYRzl3OEowRzA4QzZpTVdOMENfMmtyTm5GWHE3YWlueE1xSEE1b1N0UXRYcXJSb28?oc=5",
-      "source": "IEEE Spectrum",
-      "published": "2026-12-02T14:01:13Z",
+      "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+      "topic": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWjJJQ09qeDlrbXpyNWwtYVk3bkZaU0FMaldPbDgxRzBRVlZsLWw2QUR4MGUzSVNBeFZKd1lLMUh2dXRzTnY0dmtHR3luLVNRMk1GaGdlTUE1U1B4N1pnWHNIZHlYVW1nQ25UY29mY0xjd0ZDVlA4RGJENU1tdU1QTVdDeXlEN1l0VFFpMEFtUXRRdFI4aVI2Y0RkQVlpTkxzMUZ5RFZXZnJzaWg4d1MtRTN6aU1sX09pRWFCREt5dmYtUERpTF9PbHdvR0ZzbDhXa0oweGNVQWwwamNs?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-07T06:02:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from IEEE Spectrum as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "A recent development in automated vehicle technology, operations, or policy has been reported by a major news outlet or research institution. The article covers progress or challenges in areas such as deployment readiness, safety validation, sensor technology, or regulatory compliance. Such updates are relevant to researchers studying the engineering, societal, and governance dimensions of autonomous mobility. Tracking these developments helps contextualise where the field stands relative to the milestones needed for widespread AV adoption.",
       "score": 49
     },
     {
@@ -68,6 +68,17 @@
       "score": 27
     },
     {
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "topic": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14725v1",
+      "source": "arXiv",
+      "published": "2026-12-09T10:19:49Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving.",
+      "abstract": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To this end, we introduce CoVL-Bench, the first vision-language reasoning and planning benchmark for cooperative driving.",
+      "score": 78
+    },
+    {
       "title": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
       "topic": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
       "url": "https://arxiv.org/abs/2611.08441v1",
@@ -88,17 +99,6 @@
       "summary": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully...",
       "abstract": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully curated driving videos spanning not only collision-related corner cases but also rare non-collision...",
       "score": 67
-    },
-    {
-      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
-      "topic": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
-      "url": "https://arxiv.org/abs/2612.12036v1",
-      "source": "arXiv",
-      "published": "2026-12-07T20:24:57Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversation from the autonomous-vehicle research agenda onto the infrastructure-operator perspective: traffic-management workflows, signal operations, incident management, and freeway operations where public-sector accountability and fail-safe defaults - not vehicle perception or control - are the binding constraints. We propose a three-role taxonomy - Chatbot, Predictor, and Controller - organized by...",
-      "abstract": "Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversation from the autonomous-vehicle research agenda onto the infrastructure-operator perspective: traffic-management workflows, signal operations, incident management, and freeway operations where public-sector accountability and fail-safe defaults - not vehicle perception or control - are the binding constraints. We propose a three-role taxonomy - Chatbot, Predictor, and Controller - organized by depth of operational coupling rather than by task domain, and argue that each role is governed by a...",
-      "score": 64
     }
   ]
 }
