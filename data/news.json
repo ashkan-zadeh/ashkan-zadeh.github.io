@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:53:23.200195Z",
+  "generated_at": "2026-12-11T23:37:27.664491Z",
   "items": [
     {
       "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning",
@@ -35,6 +35,17 @@
       "score": 49
     },
     {
+      "title": "Britain publishes draft AI safety standards before G20 talks",
+      "topic": "Britain publishes draft AI safety standards before G20 talks",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-11T02:21:04Z",
+      "category": "ai",
+      "summary": "Headline tracked from Reuters as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
+    {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "topic": "World on borrowed time with AI safety, Microsoft warns",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
@@ -53,17 +64,6 @@
       "published": "2026-12-08T14:22:00Z",
       "category": "ai",
       "summary": "Headline tracked from The Guardian as a recent AI signal.",
-      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
-      "score": 27
-    },
-    {
-      "title": "AI Safety Has a Lot to Learn From Aviation",
-      "topic": "AI Safety Has a Lot to Learn From Aviation",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jem9xdjFtNXQzOXdrdGhIZGVhQ0RQUEo5MFNfSjU4cnVCQzVIWlNJWExXSko3ZF9JSVZQZ05lYmIyNmxaWkdYdXp1UndLZnU2QnR4WmVqLUpDZUpSMkxSYjdn?oc=5",
-      "source": "IEEE Spectrum",
-      "published": "2026-12-03T16:01:04Z",
-      "category": "ai",
-      "summary": "Headline tracked from IEEE Spectrum as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
     },
