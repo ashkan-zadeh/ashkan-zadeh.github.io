@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-11T23:37:27.799580Z",
+  "updated_at": "2026-12-12T22:17:21.006189Z",
   "items": [
+    {
+      "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
+      "topic": "Nobody Can Agree On What A Robotaxi Should Look Like",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNzI0bDJYOHo0d2w2OW5TZXFXTDJTcHZnQm9UazN0QUZDTlk1aEVfN21sN2lDWU55ajdlelZPSk1oc2JULWtWUk1JQ0FFcDR4bVBTN1Q1al9mWEFndmFjTG5uRnFMUDFCdkJzNzhHVlE4b3ZZWFE?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-12T14:32:40Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 43
+    },
     {
       "title": "Britain publishes draft AI safety standards before G20 talks",
       "topic": "Britain publishes draft AI safety standards before G20 talks",
@@ -22,6 +33,17 @@
       "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
+    },
+    {
+      "title": "Germany targets faster rollout of autonomous vehicles with draft reforms",
+      "topic": "Germany targets faster rollout of autonomous vehicles with draft reforms",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVLQkppaWE5MnA5NWoydlVRT240WVgycWJrdHVxUjB1MWdYelIyU3BkMEk3akdjb09vdHJlMmtJZlIyaDFtVnhGSG5lQ3I1WnA1LS1MQ3BUaXFYWDY5NXdzX3VuUHR4U0J6RTFkWThSSnFPVEtDVkk4eEpPUVJqWEJtbzllandYYVJkZ1BibGpfeXh2a1QxZ3VVZ3lrQ041SHNfMDlmdDNPejlwWS1reXpBTmk?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-09T14:06:40Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "Tesla's robotaxi rollout is advancing as the company moves from limited pilots to broader geographic availability, with early user reports focusing on ride quality and wait times. Operational metrics such as pick-up latency, route completion rates, and disengagement frequency are being closely tracked by analysts and regulators. The deployment marks a key test of Tesla's vision-only perception stack at commercial scale, without the lidar sensors used by most competitors. Performance data from this phase will shape both regulatory approvals and public trust in the technology.",
+      "score": 51
     },
     {
       "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
