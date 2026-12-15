@@ -1,6 +1,17 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-13T21:44:46.175289Z",
+  "generated_at": "2026-12-15T01:54:47.200903Z",
   "items": [
+    {
+      "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
+      "topic": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-11T07:13:08Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
       "topic": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
@@ -24,17 +35,6 @@ window.NEWS_FEED = {
       "score": 49
     },
     {
-      "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
-      "topic": "Nobody Can Agree On What A Robotaxi Should Look Like",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNzI0bDJYOHo0d2w2OW5TZXFXTDJTcHZnQm9UazN0QUZDTlk1aEVfN21sN2lDWU55ajdlelZPSk1oc2JULWtWUk1JQ0FFcDR4bVBTN1Q1al9mWEFndmFjTG5uRnFMUDFCdkJzNzhHVlE4b3ZZWFE?oc=5",
-      "source": "InsideEVs",
-      "published": "2026-12-13T02:39:23Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 43
-    },
-    {
       "title": "Claude users’ biggest request is AI safety",
       "topic": "Claude users’ biggest request is AI safety",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
@@ -46,6 +46,17 @@ window.NEWS_FEED = {
       "score": 27
     },
     {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+      "topic": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-08T20:34:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from The Guardian as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
+    {
       "title": "World on borrowed time with AI safety, Microsoft warns",
       "topic": "World on borrowed time with AI safety, Microsoft warns",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
@@ -53,17 +64,6 @@ window.NEWS_FEED = {
       "published": "2026-12-08T17:47:05Z",
       "category": "ai",
       "summary": "Headline tracked from BBC as a recent AI signal.",
-      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
-      "score": 27
-    },
-    {
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
-      "topic": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-08T14:22:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from The Guardian as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
     },
