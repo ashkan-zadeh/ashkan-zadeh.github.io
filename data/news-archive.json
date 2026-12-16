@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:23:42.478213Z",
+  "updated_at": "2026-12-16T17:18:23.021999Z",
   "items": [
     {
       "title": "Tesla's Full Self-Driving Clears Key EU Vote",
@@ -33,6 +33,17 @@
       "summary": "Headline tracked from BBC as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
+    },
+    {
+      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "topic": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "url": "https://arxiv.org/abs/2612.24279v1",
+      "source": "arXiv",
+      "published": "2026-12-15T11:34:58Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise.",
+      "abstract": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise.",
+      "score": 68
     },
     {
       "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
