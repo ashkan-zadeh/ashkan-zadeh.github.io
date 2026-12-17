@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:18:22.892901Z",
+  "generated_at": "2026-12-17T13:14:03.851785Z",
   "items": [
     {
       "title": "Tesla's Full Self-Driving Clears Key EU Vote",
@@ -33,6 +33,17 @@
       "summary": "Headline tracked from BBC as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
+    },
+    {
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "topic": "Cumulative agentic skill creation through autonomous development and evolution",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
+      "source": "Nature",
+      "published": "2026-12-16T11:12:13Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 36
     },
     {
       "title": "Claude users’ biggest request is AI safety",
