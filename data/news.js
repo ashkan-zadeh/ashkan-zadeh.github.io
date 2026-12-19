@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-18T12:53:00.368827Z",
+  "generated_at": "2026-12-19T12:18:22.948067Z",
   "items": [
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -13,24 +13,24 @@ window.NEWS_FEED = {
       "score": 49
     },
     {
-      "title": "Tesla's Full Self-Driving Clears Key EU Vote",
-      "topic": "Tesla's Full Self-Driving Clears Key EU Vote",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdFZFMnFqVEpkTmJLSlZzcy12Y0F1akNMakNobmZDSHM3bndBVkRSS0FKX2EweXd2Yjl0emQ3QXdrNk1vbHczZERhbWFZd1FLeDFfY3lQaVZhWkE2NXhFdUJmM2tyVlkxQ0sxSzkwa0dxQ0lvNDJBN0dCaGhMUV9oSDh0emRUb2JlM1VrNF9SMA?oc=5",
-      "source": "Gizmodo",
-      "published": "2026-12-15T18:35:07Z",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "topic": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5",
+      "source": "BBC",
+      "published": "2026-12-15T14:06:38Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from Gizmodo as a recent automated vehicle signal.",
+      "summary": "Headline tracked from BBC as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
     },
     {
-      "title": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union",
-      "topic": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GVWFqamM2MmExYnJVTFhvVk9icVlvdDlNTkc4NGFGMnMteGNJNlVlUjI4d2ltUzZZeFhSektRdTNpV0Jwa29FTDRPMUlOdVppd0FKVzcwZGZwUkdxeGczTms4NXM1U3pkZTJn?oc=5",
-      "source": "InsideEVs",
-      "published": "2026-12-15T17:13:00Z",
+      "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
+      "topic": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pRUdZc2NVNTU2NnBBMVdZT1k0Nm5uYzlvNnlHbnVDVTE5UHZwdDU4Q2xOMk1RYmo0UjFvcUJsTEI0dzhBQWU5bG9CMk5aRUtMSXRUNkkwX3BnQlZvQUxPSnZrSWlSX0ZRNkFmVm5kYlQtLWpoTHhyRXhTOG0?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-15T12:36:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
     },
