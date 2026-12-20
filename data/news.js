@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-19T12:18:22.948067Z",
+  "generated_at": "2026-12-20T12:26:01.248637Z",
   "items": [
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -24,15 +24,15 @@ window.NEWS_FEED = {
       "score": 49
     },
     {
-      "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-      "topic": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pRUdZc2NVNTU2NnBBMVdZT1k0Nm5uYzlvNnlHbnVDVTE5UHZwdDU4Q2xOMk1RYmo0UjFvcUJsTEI0dzhBQWU5bG9CMk5aRUtMSXRUNkkwX3BnQlZvQUxPSnZrSWlSX0ZRNkFmVm5kYlQtLWpoTHhyRXhTOG0?oc=5",
-      "source": "Electrek",
-      "published": "2026-12-15T12:36:00Z",
+      "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
+      "topic": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-19T15:12:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
+      "score": 43
     },
     {
       "title": "Temporal shifts in human perception of automated vehicles",
