@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:26:01.344369Z",
+  "updated_at": "2026-12-21T15:31:43.355902Z",
   "items": [
     {
       "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
@@ -495,6 +495,17 @@
       "summary": "Headline tracked from Reuters as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
+    },
+    {
+      "title": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
+      "topic": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
+      "url": "http://ieeexplore.ieee.org/document/11810148",
+      "source": "IEEE Open Journal of Intelligent Transportation Systems",
+      "published": "2026-11-23T13:17:18Z",
+      "category": "journal-rss",
+      "summary": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
+      "abstract": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
+      "score": 58
     },
     {
       "title": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",

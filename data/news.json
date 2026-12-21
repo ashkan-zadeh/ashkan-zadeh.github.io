@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:26:01.248637Z",
+  "generated_at": "2026-12-21T15:31:43.237774Z",
   "items": [
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -28,7 +28,7 @@
       "topic": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5",
       "source": "InsideEVs",
-      "published": "2026-12-19T15:12:00Z",
+      "published": "2026-12-19T14:01:04Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
@@ -46,22 +46,11 @@
       "score": 43
     },
     {
-      "title": "Cumulative agentic skill creation through autonomous development and evolution",
-      "topic": "Cumulative agentic skill creation through autonomous development and evolution",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
-      "source": "Nature",
-      "published": "2026-12-16T11:12:13Z",
-      "category": "llm",
-      "summary": "Headline tracked from Nature as a recent LLM signal.",
-      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
-      "score": 36
-    },
-    {
       "title": "Claude users’ biggest request is AI safety",
       "topic": "Claude users’ biggest request is AI safety",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
       "source": "TechCrunch",
-      "published": "2026-12-13T19:33:17Z",
+      "published": "2026-12-13T08:00:00Z",
       "category": "ai",
       "summary": "Headline tracked from TechCrunch as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
@@ -79,26 +68,15 @@
       "score": 27
     },
     {
-      "title": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
-      "topic": "Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception",
-      "url": "https://arxiv.org/abs/2611.08441v1",
-      "source": "arXiv",
-      "published": "2026-11-05T18:33:58Z",
-      "category": "arxiv-explainability-av",
-      "summary": "Cyclist fatality rates remain high despite policy support for active travel, and autonomous vehicles add complexity to mixed traffic. Neither crash statistics nor multi-model detection pipelines scale to continuous monitoring of perceived safety along a route. We present an edge-assisted crowdsensing system: handlebar cameras supply street-level frames, a vision-language model (VLM) turns each frame into structured traffic attributes through a single prompt, and an explainable boosting machine (EBM) combines them with OpenStreetMap road infrastructure and on-bike kinematics to predict a crowdsourced 1-9 safety score.",
-      "abstract": "Cyclist fatality rates remain high despite policy support for active travel, and autonomous vehicles add complexity to mixed traffic. Neither crash statistics nor multi-model detection pipelines scale to continuous monitoring of perceived safety along a route. We present an edge-assisted crowdsensing system: handlebar cameras supply street-level frames, a vision-language model (VLM) turns each frame into structured traffic attributes through a single prompt, and an explainable boosting machine (EBM) combines them with OpenStreetMap road infrastructure and on-bike kinematics to predict a crowdsourced 1-9 safety score.",
-      "score": 69
-    },
-    {
-      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
-      "topic": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
-      "url": "https://arxiv.org/abs/2612.24279v1",
-      "source": "arXiv",
-      "published": "2026-12-15T11:34:58Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise.",
-      "abstract": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise.",
-      "score": 68
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+      "topic": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-08T08:00:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from The Guardian as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
     },
     {
       "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
@@ -110,6 +88,28 @@
       "summary": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully...",
       "abstract": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully curated driving videos spanning not only collision-related corner cases but also rare non-collision...",
       "score": 67
+    },
+    {
+      "title": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
+      "topic": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
+      "url": "http://ieeexplore.ieee.org/document/11810148",
+      "source": "IEEE Open Journal of Intelligent Transportation Systems",
+      "published": "2026-11-23T13:17:18Z",
+      "category": "journal-rss",
+      "summary": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
+      "abstract": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
+      "score": 58
+    },
+    {
+      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "published": "2026-12-21T15:31:20.545139Z",
+      "category": "journal-rss",
+      "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
+      "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
+      "score": 57
     }
   ]
 }
