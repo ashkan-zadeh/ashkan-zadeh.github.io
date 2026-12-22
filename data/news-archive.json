@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-21T15:31:43.355902Z",
+  "updated_at": "2026-12-22T14:09:45.922038Z",
   "items": [
+    {
+      "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "topic": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RzJEQk51V0pOQmVrYVFRWUVNQlhRb2lnaVhYNzNZY1RhZ2U5TjhOU0VGd3dPLW9DU3Nnc1RzU0pOeXhhSkY2NmlwQjkxcjhQWUIwaHE4NFFzQlZmM3Y4?oc=5",
+      "source": "Nature",
+      "published": "2026-12-22T11:28:48Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 46
+    },
+    {
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "topic": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "url": "https://arxiv.org/abs/2612.34715v1",
+      "source": "arXiv",
+      "published": "2026-12-21T12:57:26Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
+      "abstract": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
+      "score": 76
+    },
+    {
+      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "topic": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "url": "https://arxiv.org/abs/2612.34399v1",
+      "source": "arXiv",
+      "published": "2026-12-21T09:41:37Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
+      "abstract": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
+      "score": 61
+    },
     {
       "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
       "topic": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:31:43.237774Z",
+  "generated_at": "2026-12-22T14:09:45.773351Z",
   "items": [
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -24,15 +24,26 @@
       "score": 49
     },
     {
-      "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
-      "topic": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjRwbjhScjlRRGN4Zy00dVZROXhGN3IxYVF4eElaZUJ6YjF3OFl2bzRtYldiN1J2S0EyNDZ2QncyOXFOWkRmXzRlUzlNSjFENkhVRzV0R29DRnZYSDFfeHRQUzd5ejVxUHdfTzNtakxON1VSRHAyM0hJZHhXOG0tU2Q5STlrdDlB?oc=5",
-      "source": "InsideEVs",
-      "published": "2026-12-19T14:01:04Z",
+      "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
+      "topic": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pRUdZc2NVNTU2NnBBMVdZT1k0Nm5uYzlvNnlHbnVDVTE5UHZwdDU4Q2xOMk1RYmo0UjFvcUJsTEI0dzhBQWU5bG9CMk5aRUtMSXRUNkkwX3BnQlZvQUxPSnZrSWlSX0ZRNkFmVm5kYlQtLWpoTHhyRXhTOG0?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-15T12:36:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 43
+      "score": 49
+    },
+    {
+      "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "topic": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RzJEQk51V0pOQmVrYVFRWUVNQlhRb2lnaVhYNzNZY1RhZ2U5TjhOU0VGd3dPLW9DU3Nnc1RzU0pOeXhhSkY2NmlwQjkxcjhQWUIwaHE4NFFzQlZmM3Y4?oc=5",
+      "source": "Nature",
+      "published": "2026-12-22T11:28:48Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 46
     },
     {
       "title": "Temporal shifts in human perception of automated vehicles",
@@ -46,6 +57,17 @@
       "score": 43
     },
     {
+      "title": "Cumulative agentic skill creation through autonomous development and evolution",
+      "topic": "Cumulative agentic skill creation through autonomous development and evolution",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
+      "source": "Nature",
+      "published": "2026-12-16T11:12:13Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 36
+    },
+    {
       "title": "Claude users’ biggest request is AI safety",
       "topic": "Claude users’ biggest request is AI safety",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
@@ -57,26 +79,15 @@
       "score": 27
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "topic": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbS1sUUhPbTduclBFVmw1TV81REZFYlVza1AzbVlab2haa1JTSHE1S1RjVlN4VlIzMWkzZDQ3WDBrVEU4ckYyc2J3Wk0yOEtpSnRBWGVNVVpaZ2c?oc=5",
-      "source": "BBC",
-      "published": "2026-12-08T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from BBC as a recent AI signal.",
-      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
-      "score": 27
-    },
-    {
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
-      "topic": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-08T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from The Guardian as a recent AI signal.",
-      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
-      "score": 27
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "topic": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "url": "https://arxiv.org/abs/2612.34715v1",
+      "source": "arXiv",
+      "published": "2026-12-21T12:57:26Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
+      "abstract": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
+      "score": 76
     },
     {
       "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
@@ -90,26 +101,15 @@
       "score": 67
     },
     {
-      "title": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
-      "topic": "Multi-Sensor Information Fusion in Autonomous Vehicle Perception: A Survey of Calibration, Fusion Algorithms, and Applications",
-      "url": "http://ieeexplore.ieee.org/document/11810148",
-      "source": "IEEE Open Journal of Intelligent Transportation Systems",
-      "published": "2026-11-23T13:17:18Z",
-      "category": "journal-rss",
-      "summary": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
-      "abstract": "Multi-sensor information fusion is crucial for achieving environmental perception in autonomous driving. Existing surveys on multi-sensor fusion for autonomous driving predominantly focus on algorithmic summaries, lacking systematic analysis of foundational aspects such as sensor calibration and temporal synchronization. They also fail to thoroughly explore the coupling relationships between these fundamental elements and different fusion paradigms.",
-      "score": 58
-    },
-    {
-      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
-      "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
-      "source": "Transportation Research Part A: Policy and Practice",
-      "published": "2026-12-21T15:31:20.545139Z",
-      "category": "journal-rss",
-      "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
-      "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
-      "score": 57
+      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "topic": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+      "url": "https://arxiv.org/abs/2612.34399v1",
+      "source": "arXiv",
+      "published": "2026-12-21T09:41:37Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
+      "abstract": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
+      "score": 61
     }
   ]
 }
