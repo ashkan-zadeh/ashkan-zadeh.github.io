@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-22T14:09:45.773351Z",
+  "generated_at": "2026-12-23T13:54:56.437868Z",
   "items": [
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -24,13 +24,13 @@ window.NEWS_FEED = {
       "score": 49
     },
     {
-      "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-      "topic": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pRUdZc2NVNTU2NnBBMVdZT1k0Nm5uYzlvNnlHbnVDVTE5UHZwdDU4Q2xOMk1RYmo0UjFvcUJsTEI0dzhBQWU5bG9CMk5aRUtMSXRUNkkwX3BnQlZvQUxPSnZrSWlSX0ZRNkFmVm5kYlQtLWpoTHhyRXhTOG0?oc=5",
-      "source": "Electrek",
-      "published": "2026-12-15T12:36:00Z",
+      "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
+      "topic": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-11T08:00:00Z",
       "category": "automated-vehicles",
-      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
     },
@@ -101,15 +101,15 @@ window.NEWS_FEED = {
       "score": 67
     },
     {
-      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
-      "topic": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
-      "url": "https://arxiv.org/abs/2612.34399v1",
+      "title": "Multimodal Unstructured Drive (MUDrive)",
+      "topic": "Multimodal Unstructured Drive (MUDrive)",
+      "url": "https://arxiv.org/abs/2612.37446v1",
       "source": "arXiv",
-      "published": "2026-12-21T09:41:37Z",
+      "published": "2026-12-22T16:43:53Z",
       "category": "arxiv-llm-vlm-av",
-      "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
-      "abstract": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
-      "score": 61
+      "summary": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
+      "abstract": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
+      "score": 62
     }
   ]
 };
