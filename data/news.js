@@ -1,6 +1,17 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-23T13:54:56.437868Z",
+  "generated_at": "2026-12-24T13:58:40.837252Z",
   "items": [
+    {
+      "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+      "topic": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdsRnNnejF3RkFUTjM1cW0zakxQa19lZjFpZ19RRWh0NWtJOVNvRWRaLXBrQkhyQU1qb1dlVDFLZnhMUWpJNS1oakYzaXFVYzBVelNCNVMzM0FVU05xaC1pZ2NqVFJ1YmFLWVV1RWFPUE9BYTNFV2FQWURFRWs3cQ?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-23T15:02:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
       "topic": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -17,33 +28,11 @@ window.NEWS_FEED = {
       "topic": "Tesla's self-driving system approved for whole of EU",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5",
       "source": "BBC",
-      "published": "2026-12-15T14:06:38Z",
+      "published": "2026-12-15T08:00:00Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from BBC as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
-    },
-    {
-      "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
-      "topic": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-11T08:00:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from Reuters as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
-    },
-    {
-      "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
-      "topic": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RzJEQk51V0pOQmVrYVFRWUVNQlhRb2lnaVhYNzNZY1RhZ2U5TjhOU0VGd3dPLW9DU3Nnc1RzU0pOeXhhSkY2NmlwQjkxcjhQWUIwaHE4NFFzQlZmM3Y4?oc=5",
-      "source": "Nature",
-      "published": "2026-12-22T11:28:48Z",
-      "category": "llm",
-      "summary": "Headline tracked from Nature as a recent LLM signal.",
-      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
-      "score": 46
     },
     {
       "title": "Temporal shifts in human perception of automated vehicles",
@@ -57,6 +46,17 @@ window.NEWS_FEED = {
       "score": 43
     },
     {
+      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "topic": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLXcxVGg5Q1ZBeTVWOEhLblZlZ25BVlA1Z05oZi1fVUJJSU5RbU5PdW1YeVd0eGJfWS1EcS1COE9naC1kUWVXM0wyN2xOdGdkVmxOMkEwNmNUcm02Wmg4?oc=5",
+      "source": "Nature",
+      "published": "2026-12-23T09:39:35Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 36
+    },
+    {
       "title": "Cumulative agentic skill creation through autonomous development and evolution",
       "topic": "Cumulative agentic skill creation through autonomous development and evolution",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
@@ -68,26 +68,15 @@ window.NEWS_FEED = {
       "score": 36
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "topic": "Claude users’ biggest request is AI safety",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "topic": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
       "source": "TechCrunch",
-      "published": "2026-12-13T08:00:00Z",
+      "published": "2026-12-23T22:19:38Z",
       "category": "ai",
       "summary": "Headline tracked from TechCrunch as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
-    },
-    {
-      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
-      "topic": "Do World Models Help Vision Language Models Anticipate Driving Risks",
-      "url": "https://arxiv.org/abs/2612.34715v1",
-      "source": "arXiv",
-      "published": "2026-12-21T12:57:26Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
-      "abstract": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful.",
-      "score": 76
     },
     {
       "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
@@ -110,6 +99,17 @@ window.NEWS_FEED = {
       "summary": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
       "abstract": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
       "score": 62
+    },
+    {
+      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "topic": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "url": "https://arxiv.org/abs/2612.37891v1",
+      "source": "arXiv",
+      "published": "2026-12-22T20:26:46Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
+      "abstract": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
+      "score": 58
     }
   ]
 };

@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-23T13:54:56.519208Z",
+  "updated_at": "2026-12-24T13:58:40.959118Z",
   "items": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "topic": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-23T22:19:38Z",
+      "category": "ai",
+      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
+    {
+      "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+      "topic": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHdsRnNnejF3RkFUTjM1cW0zakxQa19lZjFpZ19RRWh0NWtJOVNvRWRaLXBrQkhyQU1qb1dlVDFLZnhMUWpJNS1oakYzaXFVYzBVelNCNVMzM0FVU05xaC1pZ2NqVFJ1YmFLWVV1RWFPUE9BYTNFV2FQWURFRWs3cQ?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-23T15:02:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
+    {
+      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "topic": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLXcxVGg5Q1ZBeTVWOEhLblZlZ25BVlA1Z05oZi1fVUJJSU5RbU5PdW1YeVd0eGJfWS1EcS1COE9naC1kUWVXM0wyN2xOdGdkVmxOMkEwNmNUcm02Wmg4?oc=5",
+      "source": "Nature",
+      "published": "2026-12-23T09:39:35Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 36
+    },
+    {
+      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "topic": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "url": "https://arxiv.org/abs/2612.37891v1",
+      "source": "arXiv",
+      "published": "2026-12-22T20:26:46Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
+      "abstract": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
+      "score": 58
+    },
     {
       "title": "Multimodal Unstructured Drive (MUDrive)",
       "topic": "Multimodal Unstructured Drive (MUDrive)",
