@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-24T13:58:40.837252Z",
+  "generated_at": "2026-12-25T13:55:11.206613Z",
   "items": [
     {
       "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
@@ -46,28 +46,6 @@ window.NEWS_FEED = {
       "score": 43
     },
     {
-      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
-      "topic": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qLXcxVGg5Q1ZBeTVWOEhLblZlZ25BVlA1Z05oZi1fVUJJSU5RbU5PdW1YeVd0eGJfWS1EcS1COE9naC1kUWVXM0wyN2xOdGdkVmxOMkEwNmNUcm02Wmg4?oc=5",
-      "source": "Nature",
-      "published": "2026-12-23T09:39:35Z",
-      "category": "llm",
-      "summary": "Headline tracked from Nature as a recent LLM signal.",
-      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
-      "score": 36
-    },
-    {
-      "title": "Cumulative agentic skill creation through autonomous development and evolution",
-      "topic": "Cumulative agentic skill creation through autonomous development and evolution",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
-      "source": "Nature",
-      "published": "2026-12-16T11:12:13Z",
-      "category": "llm",
-      "summary": "Headline tracked from Nature as a recent LLM signal.",
-      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
-      "score": 36
-    },
-    {
       "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
       "topic": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
@@ -77,6 +55,28 @@ window.NEWS_FEED = {
       "summary": "Headline tracked from TechCrunch as a recent AI signal.",
       "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
       "score": 27
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "topic": "Claude users’ biggest request is AI safety",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-13T08:00:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "topic": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
+      "source": "BBC",
+      "published": "2026-12-21T22:46:57Z",
+      "category": "ai",
+      "summary": "Headline tracked from BBC as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
@@ -90,15 +90,15 @@ window.NEWS_FEED = {
       "score": 67
     },
     {
-      "title": "Multimodal Unstructured Drive (MUDrive)",
-      "topic": "Multimodal Unstructured Drive (MUDrive)",
-      "url": "https://arxiv.org/abs/2612.37446v1",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "topic": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "url": "https://arxiv.org/abs/2612.40796v1",
       "source": "arXiv",
-      "published": "2026-12-22T16:43:53Z",
+      "published": "2026-12-24T11:18:07Z",
       "category": "arxiv-llm-vlm-av",
-      "summary": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
-      "abstract": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-road data collection, particularly for rare terrain-induced failure cases. To address these challenges, we introduce MUDrive, a large-scale synthetic multimodal dataset for off-road autonomous driving generated in the Unity3D engine.",
-      "score": 62
+      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
+      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
+      "score": 61
     },
     {
       "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
