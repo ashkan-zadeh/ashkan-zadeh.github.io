@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-28T16:47:34.732145Z",
+  "generated_at": "2026-12-29T15:06:08.372854Z",
   "items": [
+    {
+      "title": "Tesla still doesn’t know how much compute self-driving needs",
+      "topic": "Tesla still doesn’t know how much compute self-driving needs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW1Ra2MyR3BSYTcxLUNDWjNBQlhkWk5LWGkyQTNrNUNRUW5MRDMwS1ZOZGNCdmZEcEtnMy15MERCNHUycFAtQ2NMSmVxZVhkcnJGVGxQaUdOcm1XSTRLM3dLNF9xRk5tYnMyZ0lZMWxidWNVYTN4RHhFbXdoalo1LXhPS2E?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-28T16:51:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
       "topic": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
@@ -20,17 +31,6 @@
       "published": "2026-12-18T12:00:00Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from The Verge as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
-    },
-    {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "topic": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5",
-      "source": "BBC",
-      "published": "2026-12-15T08:00:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from BBC as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
       "score": 49
     },
@@ -68,31 +68,31 @@
       "score": 27
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "topic": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
-      "source": "BBC",
-      "published": "2026-12-21T22:46:57Z",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "topic": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGtxSll4d0UwYzhrZURWa2VHRzVzQUF3Z1REczZ1ZTNDYzJjaHFyd0xOV2l0RlJPSmd5M3hBLUtxTFE4RFVDX3VSRzZlVXpCOXotQllmbWxWNEhhakJCc1dKUHgtU2Iybl9sY3ZacVp6MjZYM2I4TjJPbmpYWUNFOE9uUnVNZk9vSWYxYUpDc3pNRW9GRU1kNDlWVWVCbmNmOGI4?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-21T08:00:00Z",
       "category": "ai",
-      "summary": "Headline tracked from BBC as a recent AI signal.",
+      "summary": "Headline tracked from The Verge as a recent AI signal.",
       "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
       "score": 20
     },
     {
-      "title": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
-      "topic": "Evaluating Video LLMs' Understanding of Corner Cases in Autonomous Driving",
-      "url": "https://arxiv.org/abs/2611.16767v1",
+      "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "topic": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "url": "https://arxiv.org/abs/2612.44889v1",
       "source": "arXiv",
-      "published": "2026-11-12T13:15:27Z",
-      "category": "arxiv-explainability-av",
-      "summary": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully...",
-      "abstract": "Natural language explanations promised by modern Video Large Language Models (Video LLMs) offer autonomous driving systems a path toward detailed scene description and interpretable decision making on the road. While recent benchmarks have begun assessing these models on driving scenes, they mainly target routine traffic conditions and general comprehension tasks based on existing driving datasets and therefore fail to evaluate model performance on the rarest and most safety-critical driving events, also known as \"corner cases\". To provide a comprehensive evaluation of Video LLMs on precisely these scenarios, we introduce DashBench, a benchmark testing 25 Video LLMs on 1,709 carefully curated driving videos spanning not only collision-related corner cases but also rare non-collision...",
-      "score": 67
+      "published": "2026-12-28T14:08:50Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Multimodal intelligence is shifting from passive perception toward autonomous control of live software interfaces, where graphical user interface (GUI) grounding serves as a safety-critical execution layer. However, frozen Vision-Language Models (VLMs) remain prone to silent localization failures on dense interfaces, while existing training-free scaling methods prioritize acquiring magnified views without verifying local visual evidence. We propose Active Geometric Risk Control (A-GRC), a training-free, calibration-free black-box framework for trustworthy, budget-aware GUI grounding.",
+      "abstract": "Multimodal intelligence is shifting from passive perception toward autonomous control of live software interfaces, where graphical user interface (GUI) grounding serves as a safety-critical execution layer. However, frozen Vision-Language Models (VLMs) remain prone to silent localization failures on dense interfaces, while existing training-free scaling methods prioritize acquiring magnified views without verifying local visual evidence. We propose Active Geometric Risk Control (A-GRC), a training-free, calibration-free black-box framework for trustworthy, budget-aware GUI grounding.",
+      "score": 62
     },
     {
       "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
       "topic": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "url": "https://arxiv.org/abs/2612.40796v1",
+      "url": "https://arxiv.org/abs/2612.40796v2",
       "source": "arXiv",
       "published": "2026-12-24T11:18:07Z",
       "category": "arxiv-llm-vlm-av",
@@ -101,15 +101,15 @@
       "score": 61
     },
     {
-      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
-      "topic": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
-      "url": "https://arxiv.org/abs/2612.37891v1",
-      "source": "arXiv",
-      "published": "2026-12-22T20:26:46Z",
-      "category": "arxiv-llm-vlm-av",
-      "summary": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
-      "abstract": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping.",
-      "score": 58
+      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "published": "2026-12-29T15:05:46.080728Z",
+      "category": "journal-rss",
+      "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
+      "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
+      "score": 57
     }
   ]
 }

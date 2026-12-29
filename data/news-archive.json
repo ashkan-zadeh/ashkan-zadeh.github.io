@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-28T16:47:34.850958Z",
+  "updated_at": "2026-12-29T15:06:08.525369Z",
   "items": [
+    {
+      "title": "Tesla still doesn’t know how much compute self-driving needs",
+      "topic": "Tesla still doesn’t know how much compute self-driving needs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW1Ra2MyR3BSYTcxLUNDWjNBQlhkWk5LWGkyQTNrNUNRUW5MRDMwS1ZOZGNCdmZEcEtnMy15MERCNHUycFAtQ2NMSmVxZVhkcnJGVGxQaUdOcm1XSTRLM3dLNF9xRk5tYnMyZ0lZMWxidWNVYTN4RHhFbXdoalo1LXhPS2E?oc=5",
+      "source": "Electrek",
+      "published": "2026-12-28T16:51:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from Electrek as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
+    {
+      "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "topic": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+      "url": "https://arxiv.org/abs/2612.44889v1",
+      "source": "arXiv",
+      "published": "2026-12-28T14:08:50Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "Multimodal intelligence is shifting from passive perception toward autonomous control of live software interfaces, where graphical user interface (GUI) grounding serves as a safety-critical execution layer. However, frozen Vision-Language Models (VLMs) remain prone to silent localization failures on dense interfaces, while existing training-free scaling methods prioritize acquiring magnified views without verifying local visual evidence. We propose Active Geometric Risk Control (A-GRC), a training-free, calibration-free black-box framework for trustworthy, budget-aware GUI grounding.",
+      "abstract": "Multimodal intelligence is shifting from passive perception toward autonomous control of live software interfaces, where graphical user interface (GUI) grounding serves as a safety-critical execution layer. However, frozen Vision-Language Models (VLMs) remain prone to silent localization failures on dense interfaces, while existing training-free scaling methods prioritize acquiring magnified views without verifying local visual evidence. We propose Active Geometric Risk Control (A-GRC), a training-free, calibration-free black-box framework for trustworthy, budget-aware GUI grounding.",
+      "score": 62
+    },
+    {
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "topic": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "url": "https://arxiv.org/abs/2612.40796v2",
+      "source": "arXiv",
+      "published": "2026-12-24T11:18:07Z",
+      "category": "arxiv-llm-vlm-av",
+      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
+      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
+      "score": 61
+    },
     {
       "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
       "topic": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
@@ -110,6 +143,17 @@
       "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
       "abstract": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system that records the same scene simultaneously with a clean and a degraded camera, the latter subject to controlled vibration and exposure changes.",
       "score": 61
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "topic": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGtxSll4d0UwYzhrZURWa2VHRzVzQUF3Z1REczZ1ZTNDYzJjaHFyd0xOV2l0RlJPSmd5M3hBLUtxTFE4RFVDX3VSRzZlVXpCOXotQllmbWxWNEhhakJCc1dKUHgtU2Iybl9sY3ZacVp6MjZYM2I4TjJPbmpYWUNFOE9uUnVNZk9vSWYxYUpDc3pNRW9GRU1kNDlWVWVCbmNmOGI4?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-21T08:00:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from The Verge as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
