@@ -1,5 +1,5 @@
 window.NEWS_FEED = {
-  "generated_at": "2026-12-29T15:06:08.372854Z",
+  "generated_at": "2026-12-30T14:26:11.490630Z",
   "items": [
     {
       "title": "Tesla still doesn’t know how much compute self-driving needs",
@@ -28,7 +28,7 @@ window.NEWS_FEED = {
       "topic": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
       "source": "The Verge",
-      "published": "2026-12-18T12:00:00Z",
+      "published": "2026-12-18T08:00:00Z",
       "category": "automated-vehicles",
       "summary": "Headline tracked from The Verge as a recent automated vehicle signal.",
       "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
@@ -68,13 +68,13 @@ window.NEWS_FEED = {
       "score": 27
     },
     {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "topic": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGtxSll4d0UwYzhrZURWa2VHRzVzQUF3Z1REczZ1ZTNDYzJjaHFyd0xOV2l0RlJPSmd5M3hBLUtxTFE4RFVDX3VSRzZlVXpCOXotQllmbWxWNEhhakJCc1dKUHgtU2Iybl9sY3ZacVp6MjZYM2I4TjJPbmpYWUNFOE9uUnVNZk9vSWYxYUpDc3pNRW9GRU1kNDlWVWVCbmNmOGI4?oc=5",
-      "source": "The Verge",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "topic": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
+      "source": "TechCrunch",
       "published": "2026-12-21T08:00:00Z",
       "category": "ai",
-      "summary": "Headline tracked from The Verge as a recent AI signal.",
+      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
       "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
       "score": 20
     },
@@ -90,22 +90,22 @@ window.NEWS_FEED = {
       "score": 62
     },
     {
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "topic": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "url": "https://arxiv.org/abs/2612.40796v2",
+      "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+      "topic": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+      "url": "https://arxiv.org/abs/2612.46665v1",
       "source": "arXiv",
-      "published": "2026-12-24T11:18:07Z",
+      "published": "2026-12-29T14:20:03Z",
       "category": "arxiv-llm-vlm-av",
-      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
-      "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning.",
-      "score": 61
+      "summary": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model.",
+      "abstract": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model.",
+      "score": 58
     },
     {
       "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
       "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
       "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
       "source": "Transportation Research Part A: Policy and Practice",
-      "published": "2026-12-29T15:05:46.080728Z",
+      "published": "2026-12-30T14:25:43.931321Z",
       "category": "journal-rss",
       "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
       "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",
