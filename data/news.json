@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-30T14:26:11.490630Z",
+  "generated_at": "2026-12-31T14:38:25.629193Z",
   "items": [
+    {
+      "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+      "topic": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWm0wZ3V2NURuaWVvN2xZRFhXUDRhRnRSblJJSndxdFJ2OXlSNzlCT0wzeHhwdjlYbUNOQzJDYU9WSmJhem5NWjFWdU9WVERFUlhPbUhLTGZqeVVEeUEtdVJQYnJUbXU3ajRhZG9mS1NFb21PZGxueTBpbDdodw?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-30T20:52:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "Tesla still doesn’t know how much compute self-driving needs",
       "topic": "Tesla still doesn’t know how much compute self-driving needs",
@@ -24,15 +35,15 @@
       "score": 49
     },
     {
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "topic": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-18T08:00:00Z",
-      "category": "automated-vehicles",
-      "summary": "Headline tracked from The Verge as a recent automated vehicle signal.",
-      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
-      "score": 49
+      "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "topic": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RzJEQk51V0pOQmVrYVFRWUVNQlhRb2lnaVhYNzNZY1RhZ2U5TjhOU0VGd3dPLW9DU3Nnc1RzU0pOeXhhSkY2NmlwQjkxcjhQWUIwaHE4NFFzQlZmM3Y4?oc=5",
+      "source": "Nature",
+      "published": "2026-12-22T08:00:00Z",
+      "category": "llm",
+      "summary": "Headline tracked from Nature as a recent LLM signal.",
+      "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
+      "score": 46
     },
     {
       "title": "Temporal shifts in human perception of automated vehicles",
@@ -68,17 +79,6 @@
       "score": 27
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "topic": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-12-21T08:00:00Z",
-      "category": "ai",
-      "summary": "Headline tracked from TechCrunch as a recent AI signal.",
-      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
-      "score": 20
-    },
-    {
       "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
       "topic": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
       "url": "https://arxiv.org/abs/2612.44889v1",
@@ -105,7 +105,7 @@
       "topic": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
       "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005173?dgcid=rss_sd_all",
       "source": "Transportation Research Part A: Policy and Practice",
-      "published": "2026-12-30T14:25:43.931321Z",
+      "published": "2026-12-31T14:38:03.210058Z",
       "category": "journal-rss",
       "summary": "Headline tracked from Transportation Research Part A: Policy and Practice as a recent journal paper signal.",
       "abstract": "A recent development at the intersection of AI, autonomous vehicles, and intelligent mobility has been covered by a reputable technical or news publication. The article addresses advances in perception, planning, language interfaces, or regulatory frameworks relevant to next-generation transport systems. Researchers in automated driving and applied AI will find the findings pertinent to ongoing work on safe, explainable, and human-centred autonomous systems. Tracking such developments provides important context for situating individual research contributions within the broader field.",

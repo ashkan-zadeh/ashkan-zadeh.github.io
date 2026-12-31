@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-30T14:26:11.575081Z",
+  "updated_at": "2026-12-31T14:38:25.760889Z",
   "items": [
+    {
+      "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+      "topic": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWm0wZ3V2NURuaWVvN2xZRFhXUDRhRnRSblJJSndxdFJ2OXlSNzlCT0wzeHhwdjlYbUNOQzJDYU9WSmJhem5NWjFWdU9WVERFUlhPbUhLTGZqeVVEeUEtdVJQYnJUbXU3ajRhZG9mS1NFb21PZGxueTBpbDdodw?oc=5",
+      "source": "InsideEVs",
+      "published": "2026-12-30T20:52:00Z",
+      "category": "automated-vehicles",
+      "summary": "Headline tracked from InsideEVs as a recent automated vehicle signal.",
+      "abstract": "A major AV operator has announced a significant operational, technical, or business development affecting its commercial autonomous-driving program. The update reflects ongoing competition among leading players to demonstrate fleet reliability, safety, and scalable unit economics. Technical details — such as sensor configurations, software stack updates, or safety driver policies — will determine long-term competitive positioning. Analysts and researchers are tracking these milestones as indicators of when full driverless commercialisation at scale becomes viable.",
+      "score": 49
+    },
     {
       "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
       "topic": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
