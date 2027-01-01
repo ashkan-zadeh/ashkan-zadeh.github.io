@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:38:25.760889Z",
+  "updated_at": "2027-01-01T15:01:25.072991Z",
   "items": [
     {
       "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
@@ -99,6 +99,17 @@
       "summary": "Headline tracked from Nature as a recent LLM signal.",
       "abstract": "Researchers have demonstrated a new application of large language models to autonomous vehicle decision-making, explanation generation, or human-machine interaction. The approach leverages LLM reasoning capabilities to interpret sensor observations, generate natural-language explanations of driving decisions, or assist in scene understanding. Key results include improvements in interpretability, user trust, or task performance compared to purely end-to-end neural baselines. The work positions LLMs as a promising component in next-generation AV stacks that must communicate their reasoning to passengers, regulators, and safety auditors.",
       "score": 36
+    },
+    {
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "topic": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T08:00:00Z",
+      "category": "ai",
+      "summary": "Headline tracked from Reuters as a recent AI signal.",
+      "abstract": "A significant AI research or industry development has been published, with implications for capability, safety, or deployment of intelligent systems. The work advances the state of the art in areas such as model reasoning, multimodal understanding, or large-scale training methodology. Connections to autonomous systems research include perception, decision-making, natural language explanation, and human-machine interaction. The finding is likely to influence near-term research agendas at major labs and universities working on applied AI.",
+      "score": 20
     },
     {
       "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
