@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01T15:01:25.072991Z",
+  "updated_at": "2027-01-02T13:49:05.838402Z",
   "items": [
+    {
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "topic": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "source": "Reuters",
+      "published": "2027-01-01T11:43:52Z",
+      "category": "ai",
+      "summary": "Headline tracked from Reuters as a recent AI signal.",
+      "abstract": "A new report or research publication has highlighted safety considerations for advanced AI systems operating in high-stakes environments. The work examines alignment, robustness, or evaluation challenges that arise as models are deployed beyond controlled benchmarks. These findings are directly relevant to automated vehicles, where AI safety failures can have physical consequences for passengers and bystanders. The research contributes to the growing body of work on building AI systems that behave reliably under distribution shift and adversarial conditions.",
+      "score": 27
+    },
     {
       "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
       "topic": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
